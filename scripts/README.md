@@ -20,3 +20,5 @@
 - 当前新批次推荐cloud/run_research_analysis.sh，独立run_research_analysis.py与compact_research_grid.py；复用原v2科学训练/评价/数据和r64探针，逐条件完整审计后仅清理登记二进制，精确保留预测/元数据/曲线/收据/9代表adapter。旧full-retention manifest存在即拒绝自动迁移，旧训练/诊断源码未修改。详见66号。
 
 - 检修恢复：recover_research_maintenance.py默认只读；所有者确认检修并授权后--execute一次性恢复当前train，保存原进度尾部与异常证据后衔接原队列。详见67号，不用于自动重试任意失败。
+
+- 最新范围调度：cloud/run_reduced_backbones.sh，--scope all/qwen/comparators分别445/375/70。只选择原条件、复用原命令与有效收据；正常暂停后自动核验checkpoint，不修改原科学脚本或旧manifest。见68号。

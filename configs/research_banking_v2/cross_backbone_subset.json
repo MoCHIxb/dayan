@@ -1,0 +1,59 @@
+{
+  "name": "qwen_full_plus_cross_backbone_anchors_v1",
+  "qwen_model": "qwen3_8b",
+  "comparison_models": [
+    "mistral7b",
+    "phi4mini"
+  ],
+  "training_seeds": [
+    20261113,
+    20261117,
+    20261123,
+    20261129,
+    20261205
+  ],
+  "anchors": [
+    {
+      "mode": "none",
+      "rank": 8,
+      "alpha": 16
+    },
+    {
+      "mode": "none",
+      "rank": 16,
+      "alpha": 16
+    },
+    {
+      "mode": "none",
+      "rank": 16,
+      "alpha": 32
+    },
+    {
+      "mode": "none",
+      "rank": 16,
+      "alpha": 64
+    },
+    {
+      "mode": "none",
+      "rank": 32,
+      "alpha": 64
+    },
+    {
+      "mode": "nf4",
+      "rank": 16,
+      "alpha": 32
+    },
+    {
+      "mode": "int8",
+      "rank": 16,
+      "alpha": 32
+    }
+  ],
+  "counts": {
+    "qwen": 375,
+    "comparators": 70,
+    "total": 445
+  },
+  "rationale": "Qwen detailed response surface; other backbones key-condition validation, not equally exhaustive grids; no test-score selection",
+  "old_unselected_conditions": "deferred_not_failed_or_deleted"
+}

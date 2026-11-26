@@ -32,3 +32,5 @@
 当前纯文本模型清单与一次性ModelScope资产部署见[56号](docs/56_text_model_roster_and_deployment.md)；LLaVA已按最新指示取消，部署不等于训练完成。
 
 所有者已要求扩大参数分辨率并接受长时间训练；当前[65号](docs/65_full_factorial_banking_protocol.md)覆盖64号72次建议，五档Rank/Alpha完整交叉和五种子入口已实现并经CPU测试。云端实际进度尚未回报，不宣称已启动或完成。
+
+最新计算范围（2026-11-26）：所有者批准Qwen375完整矩阵＋Mistral/Phi各35代表条件，共445。当前调度入口为scripts/cloud/run_reduced_backbones.sh，先原入口正常暂停并确认退出再切换，见[68号](docs/68_reduced_backbone_queue.md)。原1125 manifest和所有科学输入/结果保持不变，未选680条件延后。

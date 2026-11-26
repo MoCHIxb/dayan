@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-26",
+  "status": "owner_approved_reduced_scope_cpu_tested_cloud_switch_pending",
+  "entry": "scripts/cloud/run_reduced_backbones.sh",
+  "guide": "docs/68_reduced_backbone_queue.md",
+  "qwen_trainings": 375,
+  "comparator_trainings_each": 35,
+  "total_trainings": 445,
+  "deferred_conditions": 680,
+  "selected_stages": 1793,
+  "tests_run": 199,
+  "tests_skipped": 5,
+  "new_tests": 4,
+  "scientific_runtime_and_original_manifest": "unchanged; original commands and valid receipts reused",
+  "switch": "normal pause and confirmed exit, then update and new entry run --scope all --resume",
+  "pause_checkpoint": "auto-selected only from verified normal pause status, revalidated before use"
+}

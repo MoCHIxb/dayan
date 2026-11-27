@@ -305,3 +305,8 @@ cloud/run_research_banking.sh check核验已有CPUv3、九项GPU诊断原收据�
 7配方为BF16 r8a16/r16a16/r16a32/r16a64/r32a64，以及NF4/int8 r16a32。新默认scope all先补Qwen再各35，结束即退出；scope qwen自动在375结束退出，scope comparators仅70。选中原命令逐字一致、已完成有效收据跳过，正常paused_checkpoint_verified状态自动取checkpoint且原全状态/输入核验不变，失败仍不自动重试。199项CPU测试含5项环境跳过，新4项覆盖数量/原命令/冻结/暂停续接。
 
 告诉用户现在即可先原analysis入口pause，不必等Qwen375结束；等paused_between_stages或paused_checkpoint_verified且实际旧进程退出后，再pull并执行bash scripts/cloud/run_reduced_backbones.sh run --scope all --resume。不要kill/Ctrl+C或在运行中改源码；不用重新prepare/probe。完成结果在analysis_v1/scope_reduction_v1/{all,qwen,comparators}_results.json及该目录execution_state.json，原全局仍可能partial1125，不能误判为新范围失败或声称1125全完成。用户已回报到第356条件（Qwen约94.7%），实际暂停/切换未由本地执行，仍待云端回报。原检修恢复条件的完整计时/峰值缺失限定保留。论文改为Qwen深入趋势＋其他模型关键条件验证，不宣称三模型同等全面。
+
+
+## 2026-11-27 缩减调度器启动前修正
+
+所有者云端已更新610bce8，plan确认445训练/1793阶段。此前Mistral BF16 r4a8 seed20261113在64步结束会话、进程查询为空；最终paused状态仍需所有者核查，未独立导入检查点证据。启动前代码复核发现缩减调度器写阶段收据时引用PROBES却遗漏导入；已补原路径常量导入，并新增递归符号表检查覆盖所有函数的全局引用，5项缩减队列CPU测试通过。未修改原冻结科学代码、条件或收据。云端须再次pull本修复后再首次run，先确认正常暂停及原进程退出。

@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-26",
+  "date": "2026-11-27",
   "files_sha256": {
     ".gitattributes": "53af6c8faa981c8e2a33e0c26db2028e2c57c9d60e185b78957a83d4971ac73c",
     ".gitignore": "93f17f943b52333d8505d768a1dfdbc441470d7e73013483b1bc10c666f26257",
@@ -111,7 +111,7 @@
     "docs/13_quantization_experiment.md": "bc1a4c5d53224b8b513fada116e8a3e7d4ad4712dbf01cb1b680a343839fa7ae",
     "docs/14_pause_handoff.md": "87ee8dd72541b2dbd8338e27534063686229fe542930eadd300b426a4fba45ec",
     "docs/15_confirmation_protocol.md": "6b0a1529dae93cf5d44d05f23dfeb60ce7d84065f58eea6639dc5b592f40e956",
-    "docs/17_new_chat_handoff.md": "4d1156d0c33ca4370dfb720c106aa908c746622c2f32ff0cacf9a1f716343d16",
+    "docs/17_new_chat_handoff.md": "e172baab5044b9d0852e725435b4d7140b28f26c72d04c33531de578f572c5a4",
     "docs/18_refocused_research_plan.md": "e7bbd32712a5daf85b7eb4a2108138c47b7d4e3276f1b0adc92f15e7a4e46ef2",
     "docs/19_data_and_style_audit.md": "edb809f42177c0b8f7514576c19902417e1b859e74cc41eedfee2120b23bfb3b",
     "docs/20_small_sample_protocol.md": "ff5cb94b10aa871968c9a1b75798363c9aaacb98a243e0f72ea568f2feb7c9c2",
@@ -304,7 +304,7 @@
     "scripts/run_peft_sequence.py": "db5092545111c4d0a11cc66ea181d5e716dd2bc4dad79fc8b64e64a39261b10c",
     "scripts/run_quantization_sequence.py": "89a3c8c53ce336c026f0374d0dca5670d18a5ba8d6250c8e63d1844e4ad6836b",
     "scripts/run_qwen8b_banking500.py": "b6988f7cad9650ccdc334ae2e3868d5cafb0373b1755854ad4cec45129b6c3ca",
-    "scripts/run_reduced_backbones.py": "c9e50d0fdd721951deb3485cb2886775f1fbfb4a27a8950d8127dbd2e4a6bd11",
+    "scripts/run_reduced_backbones.py": "29264e0b2209baec89a19de4e88dadbf5a2a4bcce691348c8790ef49ff51537a",
     "scripts/run_research_analysis.py": "b2ba11098060e235883719c015f6aabe3a2a866ebc6f87211230457946469c93",
     "scripts/run_research_banking.py": "5b94403c33ef64934c24dc4e0ecf18b993cb9e027943173a2ad1bac3ef3709a1",
     "scripts/run_research_grid.py": "e268d42cc745b94f39c14ffa789c44b298f1588ae35a9f8c550133aabd08980c",
@@ -361,7 +361,7 @@
     "tests/test_private_data_import.py": "af8311b4a150c8c1d5092650a645a8d181f43e352326f7b54e3f26437fe4ac17",
     "tests/test_quantization_sequence.py": "be3abaee9111f90f36803f0ee6ae5c3d40773707739d1670a3bb04f9f8dd9223",
     "tests/test_qwen8_first_run.py": "ad39483324bf29a8f044579b5a53a3d83e533c320bd991cfe26983e75b8df897",
-    "tests/test_reduced_backbones.py": "1591ff4739182e0b19c03ea71bf96289c7cf7c4f9581ab90ad3958bd55c5c221",
+    "tests/test_reduced_backbones.py": "18a9dae56016447e969cf3b063e3aeccd4bd477a5bb7f418133a43027bb54bda",
     "tests/test_research_chat.py": "6a3fa6602266481e92f8406840a23bc93d21c853b8725737cec7596f4ef82460",
     "tests/test_research_formal.py": "acf97ea6c52dda817b4863a86390a62d2448e9acddec253f1d28badba788dece",
     "tests/test_research_grid.py": "9f56f7a10c29205fa8545360236dac2f2dbad26bea1323ca9eb670c70408191a",

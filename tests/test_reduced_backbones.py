@@ -12,6 +12,19 @@ import run_reduced_backbones as reduced
 import run_research_analysis as original
 
 class ReducedQueueTests(unittest.TestCase):
+    def test_dispatcher_global_references_are_bound(self):
+        import builtins
+        import symtable
+        source=Path(reduced.__file__).read_text(encoding='utf-8')
+        table=symtable.symtable(source,reduced.__file__,'exec')
+        bound=set(vars(reduced))|set(vars(builtins))
+        def inspect(scope):
+            for symbol in scope.get_symbols():
+                if symbol.is_referenced() and symbol.is_global():
+                    self.assertIn(symbol.get_name(),bound)
+            for child in scope.get_children():inspect(child)
+        for child in table.get_children():inspect(child)
+        self.assertEqual(reduced.PROBES,original.PROBES)
     def test_counts_seeds_and_original_qwen_coverage(self):
         self.assertEqual(len(reduced.subset_conditions('all')),445)
         qwen=reduced.subset_conditions('qwen');self.assertEqual(len(qwen),375)

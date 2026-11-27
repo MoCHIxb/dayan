@@ -8,7 +8,7 @@ import subprocess
 import sys
 import time
 import run_research_analysis as base
-from run_research_analysis import ROOT,OUT,RUNS,grid,name,lock,check,digest,stages,verify_large_probe,disk_guard,load,fresh,verify_receipt,verify_checkpoint,inputs_snapshot,sha,write_json,inputs
+from run_research_analysis import ROOT,OUT,RUNS,PROBES,grid,name,lock,check,digest,stages,verify_large_probe,disk_guard,load,fresh,verify_receipt,verify_checkpoint,inputs_snapshot,sha,write_json,inputs
 SPEC=ROOT/'configs/research_banking_v2/cross_backbone_subset.json'
 SCOPE_DIR=OUT/'scope_reduction_v1'
 

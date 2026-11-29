@@ -34,3 +34,8 @@
 所有者已要求扩大参数分辨率并接受长时间训练；当前[65号](docs/65_full_factorial_banking_protocol.md)覆盖64号72次建议，五档Rank/Alpha完整交叉和五种子入口已实现并经CPU测试。云端实际进度尚未回报，不宣称已启动或完成。
 
 最新计算范围（2026-11-26）：所有者批准Qwen375完整矩阵＋Mistral/Phi各35代表条件，共445。当前调度入口为scripts/cloud/run_reduced_backbones.sh，先原入口正常暂停并确认退出再切换，见[68号](docs/68_reduced_backbone_queue.md)。原1125 manifest和所有科学输入/结果保持不变，未选680条件延后。
+
+
+### 三基座BF16样本量补充（2026-11-29）
+
+[协议与云端命令](docs/69_sample_size_protocol.md)：50/100/200/500条、三基座各5种子，固定r16/alpha32；新增45训练并逐证据复用原15组500条。独立入口 `bash scripts/cloud/run_sample_size_4090.sh prepare`，核验后 `run`；输出在 `experiments/research_sample_size_v1`。本地仅CPU隔离测试，不声明云端已运行。

@@ -1,0 +1,28 @@
+{
+  "status": "cpu_contract_tests_passed_cloud_execution_pending",
+  "date": "2026-11-29",
+  "protocol": "docs/69_sample_size_protocol.md",
+  "entry": "scripts/cloud/run_sample_size_4090.sh",
+  "new_trainings": 45,
+  "reused_trainings": 15,
+  "total_conditions": 60,
+  "stages": 180,
+  "models": [
+    "qwen3_8b",
+    "mistral7b",
+    "phi4mini"
+  ],
+  "sizes": [
+    50,
+    100,
+    200,
+    500
+  ],
+  "quantization": "none",
+  "rank": 16,
+  "alpha": 32,
+  "optimization_seeds": 5,
+  "local_model_execution": false,
+  "cloud_execution_verified": false,
+  "full_old_evidence_import_pending": true
+}

@@ -310,3 +310,14 @@ cloud/run_research_banking.sh check核验已有CPUv3、九项GPU诊断原收据�
 ## 2026-11-27 缩减调度器启动前修正
 
 所有者云端已更新610bce8，plan确认445训练/1793阶段。此前Mistral BF16 r4a8 seed20261113在64步结束会话、进程查询为空；最终paused状态仍需所有者核查，未独立导入检查点证据。启动前代码复核发现缩减调度器写阶段收据时引用PROBES却遗漏导入；已补原路径常量导入，并新增递归符号表检查覆盖所有函数的全局引用，5项缩减队列CPU测试通过。未修改原冻结科学代码、条件或收据。云端须再次pull本修复后再首次run，先确认正常暂停及原进程退出。
+
+
+## 2026-11-29 三基座BF16样本量补充已授权、云端待运行
+
+所有者明确要求仅BF16 LoRA，新增50/100/200各三模型×五种子=45训练，固定r16/alpha32，复用原15组500条；60条件/12个完整五种子单元。新69号协议、configs/research_sample_size_v1/protocol.json、research_sample_size及train/evaluate/audit/compact_research_samples显式独立版本、新有限控制器与cloud/run_sample_size_4090.sh。原445组、src科学代码、65/66协议、旧grid/data与旧收据不改。数据新目录data/processed/research_sample_size_v1，原500训练逐字节前缀50/100/200，每类5/10/20，共享100dev/400test原字节，不合成。原500复用必须旧manifest/445完成状态、15组60个阶段收据、保留证据重新审计及原all_results条目一致；不能只读完成状态。
+
+新45×train/test/audit/retain=180阶段；首次prepare仅CPU构建/完整原输入和原生编码核对、45配置、复用来源、空间预算；run显式云端串行GPU，冻结自身独立manifest，正常pause存16步边界全状态，run --resume只接正常暂停，失败不自动重试。检查点仅完整128/8dev/400test及审计/保留账本完成后按白名单精简，9个代表导出adapter保留，所有预测/曲线/元数据/收据保留。新输出experiments/research_sample_size_v1，完成标记complete_sample_size60_audited及results.json/results.md；旧scope目录状态不代表补充完成。新增10项CPU隔离测试覆盖算法与原execute一致、全局绑定/180命令、嵌套字节/篡改拒绝、可变样本数校验、旧15组复用与汇总篡改拒绝、安全精简路径、正常暂停续接、失败不重试、最终60组覆盖及幂等。尚无云端执行、45模型成功或完整新增证据回报；固定128更新不是相同epoch/token，五种子不是五次抽样，旧test已知。
+
+本地已收到原汇总包并完成聚合复算：445组+12基线457套混淆统计、89个五种子单元一致；全局453含8个范围外旧结果，主分析不纳入。私有报告experiments/private_transfer/summary_review_20261129/analysis.md。完整旧证据包仍待传输，Phi int8零样本268/400无效输出待原预测核查；不可把聚合核验说成本地云端逐文件审计，不重跑445组。
+
+500条复用同时对原6套BF16零样本/10示例基线重新核查阶段收据和全400预测/参考，不复用未经此次核验的其他量化基线。全部210项CPU测试通过（5项环境跳过），无本地GPU执行；云端prepare/run待所有者操作。

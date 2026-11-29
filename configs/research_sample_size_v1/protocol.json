@@ -1,0 +1,57 @@
+{
+  "protocol_id": "research_sample_size_v1",
+  "models": [
+    "qwen3_8b",
+    "mistral7b",
+    "phi4mini"
+  ],
+  "sizes": [
+    50,
+    100,
+    200,
+    500
+  ],
+  "new_sizes": [
+    50,
+    100,
+    200
+  ],
+  "training_seeds": [
+    20261113,
+    20261117,
+    20261123,
+    20261129,
+    20261205
+  ],
+  "rank": 16,
+  "alpha": 32,
+  "quantization": "none",
+  "source_data": "data/processed/banking77_8b_v1/n500",
+  "derived_data": "data/processed/research_sample_size_v1",
+  "output_root": "experiments/research_sample_size_v1",
+  "fixed": {
+    "max_length": 1536,
+    "max_new_tokens": 64,
+    "max_steps": 128,
+    "eval_steps": 16,
+    "learning_rate": 0.0001,
+    "gradient_accumulation_steps": 16,
+    "lora_dropout": 0.05
+  },
+  "new_trainings": 45,
+  "reused_trainings": 15,
+  "retention": {
+    "keep_export_seed": 20261113,
+    "delete_checkpoint_binaries_only_after_full_audit": true
+  },
+  "frozen_parent_sha256": {
+    "scripts/train_research_grid.py": "3a73a90f4e46241bfc89f6a8d51295ba6bbbb27f24cb47d43b2d5137ca18bd02",
+    "scripts/evaluate_research_grid.py": "3ab0909b2cf06304cd382d923f5a03b3465c5039c0de86139a014dbc7d73a3bf",
+    "scripts/audit_research_grid.py": "3cda1b3e5d14e15d278a65b3b21dd31eeb837ef5bfb937ec24e375db87c75590",
+    "scripts/compact_research_grid.py": "9e941d860e2edd7856c57a3a510a5509c20ac710f121d86f99075f8731d3219d",
+    "scripts/research_grid.py": "e5796aff3fb59a3e10003b6f5eaa005740d9c5edf05f91f0777001a936a7d874",
+    "scripts/run_research_analysis.py": "b2ba11098060e235883719c015f6aabe3a2a866ebc6f87211230457946469c93",
+    "configs/research_banking_v2/grid.json": "91bd099c7bd268c059ef0ae695beb4a41c6bb60deddf8e2a298a5ea5bf077c57"
+  },
+  "limitations": "Fixed nested records and optimization seeds; equal128 updates, not equal epochs/tokens; prior test observations known; no significance/equivalence or full77/forgetting claims."
+}

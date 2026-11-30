@@ -41,3 +41,5 @@
 - **当前队列范围：[68：Qwen375＋两基座各35的安全切换](68_reduced_backbone_queue.md)**，新操作范围445，不修改冻结科学代码和原1125 manifest；先正常暂停，再用新入口续跑。
 
 - [69 三基座BF16 LoRA样本量补充协议与云端命令](69_sample_size_protocol.md)（45新增＋15复用，独立冻结与收据）。
+
+- [71 样本量prepare元数据读取修复](71_sample_size_prepare_recovery.md)（CPU准备阶段KeyError:intent；更新后重新prepare，无GPU重跑）。

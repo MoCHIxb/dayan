@@ -77,6 +77,34 @@ class SampleSizeTests(unittest.TestCase):
                 with self.assertRaises(ValueError):design.verify_data()
                 self.assertEqual((source/'test.jsonl').read_bytes(),original)
 
+    def test_real_validator_strips_metadata_but_preparation_keeps_original_bytes(self):
+        # Isolated synthetic schema fixtures, never formal data or model training.
+        import hashlib
+        from personal_llm_data.personal_data import verify_prepared
+        from personal_llm_data.banking77 import LABELS
+        d=design.spec()
+        with tempfile.TemporaryDirectory() as td,patch.object(design,'ROOT',Path(td)),patch.object(design,'spec',return_value=d):
+            root=Path(td);source=root/d['source_data'];source.mkdir(parents=True)
+            for split,n in [('train',500),('dev',100),('test',400)]:
+                rows=[]
+                for i in range(n):
+                    token=hashlib.sha256(f'unit-fixture/{split}/{i}'.encode()).hexdigest();label=LABELS[i%10]
+                    rows.append(dict(id=f'fixture-{split}-{i}',source_group=token,intent=label,provenance={'test_fixture_only':True},messages=[dict(role='user',content=json.dumps({'user_request':'unit fixture '+token})),dict(role='assistant',content=json.dumps({'label':label}))]))
+                (source/(split+'.jsonl')).write_text(''.join(json.dumps(r)+'\n' for r in rows),encoding='utf-8')
+            hashes={split+'.jsonl':design.sha(source/(split+'.jsonl')) for split in ('train','dev','test')}
+            design.fresh(source/'manifest.json',dict(schema_version=1,purpose='personal_adapter_example_v1',counts=dict(train=500,dev=100,test=400),files_sha256=hashes,real_authorization_declared=True,manual_near_duplicate_review_declared=True))
+            design.fresh(root/'repro/banking77_assets.json',dict(data_sha256={'n500/'+k:v for k,v in hashes.items()}))
+            normalized=verify_prepared(source);self.assertNotIn('intent',normalized['train'][0]);self.assertNotIn('provenance',normalized['train'][0])
+            raw=design.source_rows();self.assertIn('intent',raw['train'][0]);self.assertIn('provenance',raw['train'][0])
+            counts=design.prepare_data();self.assertEqual(counts['100'],dict(train=100,dev=100,test=400))
+            self.assertEqual(design.verify_data(),counts)
+            for size in (50,100,200):
+                target=root/d['derived_data']/f'n{size}'
+                self.assertNotIn('intent',verify_prepared(target)['train'][0])
+                self.assertEqual((target/'train.jsonl').read_bytes(),b''.join((source/'train.jsonl').read_bytes().splitlines(keepends=True)[:size]))
+            (root/d['derived_data']/'n100/test.jsonl').write_bytes((source/'test.jsonl').read_bytes()+b'\n')
+            with self.assertRaises(ValueError):design.verify_data()
+
     def test_variable_count_validator_rejects_wrong_count_or_recipe(self):
         c=design.canonical_config('qwen3_8b',100,20261113)
         with tempfile.TemporaryDirectory() as td,patch.object(train,'ROOT',Path(td)):

@@ -34,7 +34,10 @@ def frozen_parents():
         if sha(ROOT/relative)!=expected:raise ValueError('Frozen scientific parent changed: '+relative)
 
 def source_rows():
-    d=spec();source=ROOT/d['source_data'];rows=verify_prepared(source)
+    d=spec();source=ROOT/d['source_data'];verify_prepared(source)
+    # The validator intentionally returns only id/group/messages for model use.
+    # Read the verified original bytes again to retain intent/provenance metadata.
+    rows={split:read_rows(source/(split+'.jsonl')) for split in ('train','dev','test')}
     expected=load(ROOT/'repro/banking77_assets.json')['data_sha256']
     for split in ('train','dev','test'):
         if sha(source/(split+'.jsonl'))!=expected['n500/'+split+'.jsonl']:raise ValueError('Original official-selected records changed')
@@ -72,7 +75,8 @@ def prepare_data():
 def verify_data():
     source=source_rows();directory=ROOT/spec()['derived_data'];result={}
     for size in spec()['new_sizes']:
-        target=directory/f'n{size}';rows=verify_prepared(target)
+        target=directory/f'n{size}';verify_prepared(target)
+        rows={split:read_rows(target/(split+'.jsonl')) for split in ('train','dev','test')}
         if rows!=dict(source,train=source['train'][:size]):raise ValueError('Derived data not exact original prefix/shared dev/test')
         hashes={split+'.jsonl':sha(target/(split+'.jsonl')) for split in rows}
         if load(target/'manifest.json')!=view_manifest(size,rows,hashes):raise ValueError('Derived manifest/provenance changed')

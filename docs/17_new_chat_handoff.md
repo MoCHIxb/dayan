@@ -321,3 +321,8 @@ cloud/run_research_banking.sh check核验已有CPUv3、九项GPU诊断原收据�
 本地已收到原汇总包并完成聚合复算：445组+12基线457套混淆统计、89个五种子单元一致；全局453含8个范围外旧结果，主分析不纳入。私有报告experiments/private_transfer/summary_review_20261129/analysis.md。完整旧证据包仍待传输，Phi int8零样本268/400无效输出待原预测核查；不可把聚合核验说成本地云端逐文件审计，不重跑445组。
 
 500条复用同时对原6套BF16零样本/10示例基线重新核查阶段收据和全400预测/参考，不复用未经此次核验的其他量化基线。全部210项CPU测试通过（5项环境跳过），无本地GPU执行；云端prepare/run待所有者操作。
+
+
+## 2026-11-30 样本量prepare的intent元数据修复
+
+所有者粘贴f490cd4云端prepare报KeyError:intent，位置为source_rows，早于新数据目录创建/配置物化和任何GPU训练。原因：verify_prepared返回模型用标准字段，丢弃intent/provenance；构建器误用其返回值做元数据统计。只改独立research_sample_size.py：先原校验，再读原JSONL保留元数据；verify_data同样处理。旧验证器、冻结445源码、69科学协议和数据/标签/预算不变。新增真实验证器回归，并在临时目录使用现有真实BANKING77原500记录完成50/100/200构建/审核，100dev/400test原字节不变。211项CPU测试通过（5跳过），云端修复后结果仍待回报。无需删除目录或run --resume，pull后重新prepare，核验通过才首次run。失败粘贴和哈希私有保存experiments/maintenance_20261130；操作说明docs/71_sample_size_prepare_recovery.md。

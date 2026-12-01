@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-01",
+  "purpose": "Private exact-byte transfer only; new generation-task protocol and GPU probes pending",
+  "files_sha256": {
+    "dataset_report.json": "0c9648931d99e8548b81545c76e36fdd5e09dfccb475121215648bc80e4b7d09",
+    "train_500.jsonl": "a1c604779aa7e73e15fa06c8e5dae613a63f77e09b3de56ddb8e4f6f30b7dcf0",
+    "dev.jsonl": "f7bd6a6655bf5a1ebef5b8db8369f7fa517b59fac300db76116a57f94c5a7bd6",
+    "test.jsonl": "857e2283a655261f99f9635178bc12acd333574820e71c468f8e34586daf6f9f"
+  },
+  "counts": {
+    "train": 500,
+    "dev": 1500,
+    "test": 1496
+  },
+  "source": "Existing real LaMP-7 BM25-k12 records; preserve raw text, profile, reference and original retrieval",
+  "synthetic_records": 0,
+  "publication": "Data/private transfer excluded; manifest hashes only",
+  "planned_models": [
+    "qwen3_8b",
+    "mistral7b"
+  ],
+  "planned_new_trainings": 12,
+  "original_corpus_score_bootstrap": "Unchanged; future new predictions require full original evaluation and2000 paired resamples"
+}

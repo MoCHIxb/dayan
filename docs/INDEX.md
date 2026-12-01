@@ -47,3 +47,6 @@
 - [72 云端只读CPU证据分析](72_cloud_cpu_analysis.md)（原轨迹留云端，下载质量资源表、数值曲线、诊断与哈希小包）。
 
 - [73 云端优先补充实验与本地CPU收尾](73_followup_execution.md)
+
+- [74 Qwen真实数据重新抽样12次](74_data_resampling_protocol.md)
+- [75 LaMP两基座私有数据及原生预算准备](75_lamp8b_data_preparation.md)

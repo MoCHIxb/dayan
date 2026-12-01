@@ -341,3 +341,12 @@ cloud/run_research_banking.sh check核验已有CPUv3、九项GPU诊断原收据�
 新增73号、research_followup_v1协议、run_research_followup.py及cloud入口：第一批仅三基座BF16各两套新十示例（训练500选取、排除旧10条、两套互斥，每类1条），共6次完整400推理，零训练；原生模板/greedy64/严格JSON评分不变。prepare先重新核验已完成all-scope CPU审计的全部原文件，再冻结工具/协议/示例与旧输入；同旧pipeline/GPU锁，失败不重试，正常pause等完整400结束。24固定比较导出私有联合标签模式计数，不含原文/测试ID，供本地analyze_followup_statistics.py使用既有.venv numpy做2000次类别分层配对bootstrap。五优化种子固定、共享测试抽样，报告条件测试区间及独立种子差值SD，不作确认性、等效或多重比较显著结论，不修改原LaMP统计。首次云端执行尚待所有者命令回报，无本地模型启动。
 
 后续建议为Qwen/Mistral两基座LaMP500 BF16/NF4三种子12训练，以及Qwen50/100三套抽样各两种子12训练；这两批仍待独立协议、私有数据同步/预算探针和runner准备，未混入第一批，不恢复历史全量矩阵。Phi继续分类对照，不擅自扩大两基座LaMP预算。主观盲评/付费judge/大规模通用能力矩阵继续暂停。本地负责CPU统计、图表和结题稿更新，云端模型工作不改为本地运行。
+## 2026-12-01 后续：Qwen数据重抽样12次已备好，LaMP私有准备
+
+首批dayan-followup-statistics包已下载（SHA a300e6a250fc419e213625a2e89a1059e826e2da0cc7c78aa6413533528bae81）；本地24×2000类别分层配对测试bootstrap完成，240套联合计数混淆矩阵与原结果/新提示汇总一致。新few-shot Qwen89.71/91.23、Mistral89.37/88.37、Phi88.18/86.54均低于各自原提示。Qwen相对原提示差+1.19pp条件区间[-0.67,3.09]跨0；Mistral/Phi对三套提示区间均正，六个量化对BF16区间均跨0，不等效/显著性宣称。私有followup_statistics_review_20261201/interpretation.md，不冒称本地读取了六份原始新预测/收据。
+
+所有者要求继续后续实验。新增74号、research_data_resampling_v1、run_data_resampling_4090.sh，固定Qwen BF16 r16/a32、50/100条×数据种子20261203/20261207/20261211×优化种子20261113/20261117=12训练/48阶段，原500池内按类ID排序随机打乱再交错、同套50为100逐字节前缀，每类5/10条，dev100/test400原字节不变。独立train/evaluate/audit/compact版本保留原科学体及完整128/8dev/400test、暂停恢复/失败保留/审计后精确释放；不修改旧grid/20/24/65/66/69或已完成输出。每数据集两优化种子均值/SD和三数据集均值变动分别报告，不能再用旧五种子强制汇总器。6代表adapter保留，其余预测/曲线/收据及删前账本全留，完成标记complete_data_resampling12_audited。package输出小型dayan-data-resampling-analysis.tar.gz供本地分析。第一批六推理完成与旧all-scope审计是前置，prepare重核验原保留文件，不是GPU启动。
+
+新增75号/repro/lamp8b_private_assets.json/prepare_lamp8b_followup.py：现有LaMP train500/dev1500/test1496与dataset_report四文件原字节私有包已生成，experiments/private_transfer/dayan-lamp8b-data.tar.gz，2616229 bytes，SHA402fe2cff36af91519fcaa2fdf3cd06ef9376e7f34395cff4b99c556f4ca7a9e，sidecar同目录。不上传GitHub，只传所有者云端。CPU preflight按Qwen/Mistral全部6992次原生编码检查完整prompt/target边界，列1536/2048/3072/4096上下文和128/256目标覆盖，不裁样本、不自动改预算；training_ready=false。拟LaMP两模型×BF16/NF4×三种子12训练，尚待真实云端长度回报、独立长文本GPU保存/恢复探针、完整评价与原corpus_score统计协议及runner，不将其接入本次12分类队列。可在另终端运行独立CPU LaMP准备，不启动第二GPU任务。
+
+新增12项CPU回归（含真实数据临时构建/字节和嵌套验证、算法AST一致、全局引用、状态/磁盘/保留保护、分层汇总、LaMP传输不覆盖），全套246项通过。云端12训练/LaMP原生编码/GPU未实际执行，本地未加载模型。云端新入口等待所有者命令执行；收到完整结果后本地CPU统计/图表及结题稿更新继续。盲评/付费judge/大规模通用矩阵仍暂停。

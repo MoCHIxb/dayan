@@ -50,3 +50,5 @@
 
 - [74 Qwen真实数据重新抽样12次](74_data_resampling_protocol.md)
 - [75 LaMP两基座私有数据及原生预算准备](75_lamp8b_data_preparation.md)
+
+- [76 LaMP两基座实际输入GPU诊断](76_lamp8b_probe_protocol.md)

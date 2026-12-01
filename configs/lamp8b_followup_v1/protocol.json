@@ -1,0 +1,35 @@
+{
+  "protocol_id": "lamp8b_followup_v1",
+  "phase": "real_input_gpu_diagnostics_only",
+  "models": [
+    "qwen3_8b",
+    "mistral7b"
+  ],
+  "quantizations": [
+    "none",
+    "nf4"
+  ],
+  "rank": 16,
+  "alpha": 32,
+  "max_length": 1536,
+  "max_new_tokens": 128,
+  "diagnostic_seed": 20261201,
+  "diagnostic_train_records": 2,
+  "diagnostic_steps": 2,
+  "native_budget_sha256": "dab4b58d98eec21c5e5a9703be095767d991bb97bfbae69ea7eb0fbc20bf1e2a",
+  "formal_proposal": {
+    "new_trainings": 12,
+    "training_seeds": [
+      20261113,
+      20261117,
+      20261123
+    ],
+    "train_records": 500,
+    "dev_records": 1500,
+    "test_records": 1496,
+    "updates": 128,
+    "dev_every": 16,
+    "training_runner": "pending_four_real_input_probe_results_and_full_evaluation_protocol"
+  },
+  "limitations": "Diagnostics use longest real training records only; no synthesized padding or test training, no full1496 evaluation, no uninterrupted-equivalence or formal campaign success claim."
+}

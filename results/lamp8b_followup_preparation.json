@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-01",
+  "status": "four_actual_input_gpu_diagnostic_pairs_prepared_cloud_unexecuted",
+  "models": [
+    "qwen3_8b",
+    "mistral7b"
+  ],
+  "modes": [
+    "none",
+    "nf4"
+  ],
+  "rank": 16,
+  "alpha": 32,
+  "max_length": 1536,
+  "max_new_tokens": 128,
+  "complete_native_records_each_model": {
+    "train": 500,
+    "dev": 1500,
+    "test": 1496
+  },
+  "max_full_sequence": 801,
+  "max_prompt_plus_generation": {
+    "qwen3_8b": 905,
+    "mistral7b": 862
+  },
+  "diagnostic_source": "two longest real native training sequences, no synthetic padding/test training",
+  "cpu_new_tests_passed": 8,
+  "cpu_full_regression_tests_passed": 254,
+  "entry": "scripts/cloud/gpu_probe_lamp8b.sh",
+  "guide": "docs/76_lamp8b_probe_protocol.md",
+  "training_ready": false,
+  "formal_new_trainings": 12,
+  "formal_runner": "pending_actual_four_gpu_diagnostic_results_and_complete_evaluation_protocol",
+  "limits": "CPU native lengths and tests do not prove GPU fit or formal training completion; original4B science and corpus_score statistics untouched."
+}

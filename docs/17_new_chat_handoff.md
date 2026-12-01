@@ -350,3 +350,14 @@ cloud/run_research_banking.sh check核验已有CPUv3、九项GPU诊断原收据�
 新增75号/repro/lamp8b_private_assets.json/prepare_lamp8b_followup.py：现有LaMP train500/dev1500/test1496与dataset_report四文件原字节私有包已生成，experiments/private_transfer/dayan-lamp8b-data.tar.gz，2616229 bytes，SHA402fe2cff36af91519fcaa2fdf3cd06ef9376e7f34395cff4b99c556f4ca7a9e，sidecar同目录。不上传GitHub，只传所有者云端。CPU preflight按Qwen/Mistral全部6992次原生编码检查完整prompt/target边界，列1536/2048/3072/4096上下文和128/256目标覆盖，不裁样本、不自动改预算；training_ready=false。拟LaMP两模型×BF16/NF4×三种子12训练，尚待真实云端长度回报、独立长文本GPU保存/恢复探针、完整评价与原corpus_score统计协议及runner，不将其接入本次12分类队列。可在另终端运行独立CPU LaMP准备，不启动第二GPU任务。
 
 新增12项CPU回归（含真实数据临时构建/字节和嵌套验证、算法AST一致、全局引用、状态/磁盘/保留保护、分层汇总、LaMP传输不覆盖），全套246项通过。云端12训练/LaMP原生编码/GPU未实际执行，本地未加载模型。云端新入口等待所有者命令执行；收到完整结果后本地CPU统计/图表及结题稿更新继续。盲评/付费judge/大规模通用矩阵仍暂停。
+## 2026-12-01 数据重抽样已完成，LaMP原生预算收到并备好四组GPU探针
+
+所有者下载dayan-data-resampling-analysis.tar.gz与native_budget_v1.json。前者SHA9084aa7aeaa3aadb6f179ec8193d8bf94a72d89d58f7d34b1e230025718b815e，149成员安全展开；本地核查12训练/48阶段收据、12完整128步及8dev曲线/最佳选择、12混淆指标，18个重构JSONL字节哈希一致，6派生manifest按Linux LF元数据传输匹配。包不含原预测/检查点状态/原会话attempt，本地不称重新读取这些原件；云端package重审。私有resampling_review_20261201/analysis.md。
+
+三抽样50/100 Macro-F1两种子均值分别88.24/91.02、84.56/86.89、90.50/91.36。三套数据均值平均87.77/89.76，数据均值间SD3.00/2.49pp；同两优化种子的旧固定集91.44/90.91，分开报告，不混旧五种子。新三套均值100优于50，但六个同种子差值仍有一项反向；不能把旧100低于50视普遍规律。20261207的50条均值低于zero-shot85.76，全部12次invalid0，负结果真实保留；抽样同时改变条目/顺序，2优化种子也不确定旧seed20261129异常根因。6次最佳dev16步，5次32步，1次48步，不据此改旧冻结预算。
+
+LaMP两模型完整6992次原生编码无issues；最大完整序列均801。Qwen最大prompt777/target96，Mistral734/91，候选1536上下文/128输出完整覆盖（prompt+128为905/862）。公开只保存聚合native预算results/lamp8b_native_budget.json及新准备状态，不发布任何原文/逐条预测。
+
+新增76号、configs/lamp8b_followup_v1/protocol.json、gpu_probe_lamp8b.py/cloud入口：四组Qwen/Mistral×BF16/NF4，r16/a32。各自重新编码全部500训练并选最长两条真实记录，独立step1保存adapter/optimizer/scheduler/Torch CPU-CUDA/Python-NumPy RNG及trainer状态，新进程恢复step2、有限loss/梯度并生成128，生成cache开启。默认plan或缺--execute不执行，run --execute才串行GPU；共享旧pipeline/GPU锁，失败留现场，不重试旧目录。verify核验七类必需状态、适配器r16/a32/目标模块、两条长度、两次有限loss/资源、生成哈希/来源/长度及模型资产原文件关联。诊断只用train，不合成padding或训练test，不冒充正式12训练/全1496测试/无中断数值等价。training_ready仍false。需要所有者云端run/verify回报后继续正式12训练及完整评价协议/runner，不自动启动后续长队列。
+
+新增8项CPU测试含原生完整覆盖/超长拒绝、默认不执行、最长真实记录选择、原诊断科学体AST一致、状态篡改/缺失拒绝等；完整254项CPU回归通过。旧gpu_probe_research/grid及20/24/65/66/69/74、新已完成科学实现均未修改。结果和CPU检查不证明云端GPU已通过，本地未运行模型。旧项目未提交论文草稿和其他工作区改动继续保留。

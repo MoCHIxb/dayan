@@ -1,12 +1,15 @@
 {
   "date": "2026-12-01",
-  "status": "data_resampling12_runner_prepared_cloud_unexecuted",
+  "status": "completed_cloud_export_checked_local",
   "new_trainings": 12,
   "stages": 48,
   "model": "qwen3_8b",
   "precision": "BF16 LoRA",
   "data_draws": 3,
-  "train_sizes": [50, 100],
+  "train_sizes": [
+    50,
+    100
+  ],
   "optimization_seeds_per_draw": 2,
   "rank": 16,
   "alpha": 32,
@@ -18,7 +21,22 @@
   "cpu_full_regression_tests_passed": 246,
   "guide": "docs/74_data_resampling_protocol.md",
   "entry": "scripts/cloud/run_data_resampling_4090.sh",
-  "lamp_next": "Private exact-byte500/1500/1496 transfer packaged; two-backbone CPU budget inventory ready; long-context GPU probes and formal12-training runner pending",
+  "lamp_next": "Native CPU lengths received/checked, four actual-input GPU probe pairs prepared; formal12 runner pending probe results and complete evaluation protocol",
   "lamp_data_guide": "docs/75_lamp8b_data_preparation.md",
-  "limits": "CPU checks not GPU success. No local model run, old source/result changes, synthetic training records, paid judge or general matrix."
+  "limits": "CPU checks not GPU success. No local model run, old source/result changes, synthetic training records, paid judge or general matrix.",
+  "cloud_result_status": "complete_data_resampling12_audited",
+  "analysis_archive_sha256": "9084aa7aeaa3aadb6f179ec8193d8bf94a72d89d58f7d34b1e230025718b815e",
+  "local_evidence": "48 receipts,12 full128-step/8dev curves,12 confusion scores,18 exact reconstructed JSONL hashes and6 Linux-LF metadata hashes checked; raw predictions/checkpoint state not in download",
+  "macro_f1_draw_means_pct": {
+    "50": [
+      88.24370948902325,
+      84.55515696178375,
+      90.49884526324487
+    ],
+    "100": [
+      91.01720386462209,
+      86.88869060418604,
+      91.36456286707099
+    ]
+  }
 }

@@ -1,0 +1,15 @@
+{
+  "protocol_id": "research_followup_v1",
+  "models": ["qwen3_8b", "mistral7b", "phi4mini"],
+  "demonstration_selection_seeds": [20261201, 20261202],
+  "training_seeds": [20261113, 20261117, 20261123, 20261129, 20261205],
+  "new_generations": 6,
+  "new_training_runs": 0,
+  "test_records": 400,
+  "bootstrap_resamples": 2000,
+  "bootstrap_seed": 20261201,
+  "comparison_count": 24,
+  "inference": "BF16 native template, greedy64, no truncation; same catalog and request",
+  "statistics": "class-stratified paired test bootstrap of mean per-seed Macro-F1 difference, trained seeds held fixed; no p-values/equivalence or confirmatory claim",
+  "scope": "First follow-up phase only; LaMP12 and data-subset12 are separately pending, not automatic queues"
+}

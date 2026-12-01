@@ -45,3 +45,5 @@
 - [71 样本量prepare元数据读取修复](71_sample_size_prepare_recovery.md)（CPU准备阶段KeyError:intent；更新后重新prepare，无GPU重跑）。
 
 - [72 云端只读CPU证据分析](72_cloud_cpu_analysis.md)（原轨迹留云端，下载质量资源表、数值曲线、诊断与哈希小包）。
+
+- [73 云端优先补充实验与本地CPU收尾](73_followup_execution.md)

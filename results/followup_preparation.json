@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-01",
+  "status": "phaseA_prepared_in_code_cloud_unexecuted",
+  "entry": "scripts/cloud/run_research_followup.sh",
+  "guide": "docs/73_followup_execution.md",
+  "new_training_runs": 0,
+  "new_cloud_generations": 6,
+  "full_test_records_per_generation": 400,
+  "fixed_exploratory_comparisons": 24,
+  "local_statistics": "CPU only, existing .venv numpy, after private compact export download",
+  "cpu_new_tests_passed": 12,
+  "cpu_full_regression_tests_passed": 234,
+  "next_batches": {"lamp_two_backbones_12": "separate_protocol_and_runner_pending", "qwen_data_subset_12": "separate_protocol_and_runner_pending"},
+  "limitations": "No cloud execution claimed. No paid judge, blind review, general matrix or completed training restarted. Existing frozen results and corpus_score statistics unchanged."
+}

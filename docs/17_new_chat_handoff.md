@@ -333,3 +333,11 @@ cloud/run_research_banking.sh check核验已有CPUv3、九项GPU诊断原收据�
 所有者已回报补充complete_sample_size60_audited（45新增+15复用），results SHA6296a64b95b9d3a49499db7352257d65e7b5160a73e1acc9491c20b69c4ea1f0，GPU空闲；尚未导入本地补充原文件。主体轨迹太大，所有者要求改为云端脚本分析。新增analyze_cloud_evidence.py和cloud/analyze_evidence_cpu.sh，72号说明。默认scope all只读核验主体445+新增45（规模结果60含复用）；原manifest/输入/收据、删前账本、128步曲线与8dev、最佳/终点元数据、400预测ID/参考和严格评分、两轮分组重聚合及12LLM基线。模型文件SHA流式读取一次缓存，不加载Torch/模型、无GPU训练/生成/新bootstrap，不调用会改写原状态的旧report入口。只写新experiments/cloud_analysis_v1时间目录，失败保留，不自动重试。
 
 导出main/sample cells CSV、490唯一run的数值曲线gzip、固定18组同种子描述性差值、异常原因计数（不导出原文/测试ID）、原结果复核副本及哈希清单到小tar.gz。500 TF-IDF基线重算对照原件，另增50/100/200同冻结算法CPU参照，明确新描述性而非历史冻结结果。检修不完整成本排除并标有效种子数，质量保留；Phi int8异常只按原预测诊断，不凭格式/子串推语义正确或确定根因。已精简权重无法重放，小包不是完整原件备份，原云盘证据不删除。新增11项隔离CPU回归含完整单run与最终打包，222项全回归通过（5跳过）；尚未在云端运行本分析，不宣称实际核验完成。
+
+## 2026-12-01 补充结果与云端优先分工
+
+所有者新指示：涉及Qwen3-8B/Mistral/Phi的补充工作优先云端，其他分析本地进行。已收到dayan-cloud-analysis.tar.gz（SHA b1e12cb71b2a279752c0a4e15ffb1dfbda24bdb1a113834af761d0c5a101ffaa），云端审计445主体＋45新增＋12基线；本地复核490条完整128步/8dev曲线、517套混淆矩阵指标（含15复用）、18描述性差值和与补充原包共有2328个成员哈希一致。主体原始预测/完整收据未全量下载，不称本地重读全部云端原件；已删除权重仍为账本核验。私有分析cloud_analysis_review_20261201/local_analysis.md。原补充样本量results SHA6296a64b95b9d3a49499db7352257d65e7b5160a73e1acc9491c20b69c4ea1f0，45新增原包本地独立复核已通过。
+
+新增73号、research_followup_v1协议、run_research_followup.py及cloud入口：第一批仅三基座BF16各两套新十示例（训练500选取、排除旧10条、两套互斥，每类1条），共6次完整400推理，零训练；原生模板/greedy64/严格JSON评分不变。prepare先重新核验已完成all-scope CPU审计的全部原文件，再冻结工具/协议/示例与旧输入；同旧pipeline/GPU锁，失败不重试，正常pause等完整400结束。24固定比较导出私有联合标签模式计数，不含原文/测试ID，供本地analyze_followup_statistics.py使用既有.venv numpy做2000次类别分层配对bootstrap。五优化种子固定、共享测试抽样，报告条件测试区间及独立种子差值SD，不作确认性、等效或多重比较显著结论，不修改原LaMP统计。首次云端执行尚待所有者命令回报，无本地模型启动。
+
+后续建议为Qwen/Mistral两基座LaMP500 BF16/NF4三种子12训练，以及Qwen50/100三套抽样各两种子12训练；这两批仍待独立协议、私有数据同步/预算探针和runner准备，未混入第一批，不恢复历史全量矩阵。Phi继续分类对照，不擅自扩大两基座LaMP预算。主观盲评/付费judge/大规模通用能力矩阵继续暂停。本地负责CPU统计、图表和结题稿更新，云端模型工作不改为本地运行。

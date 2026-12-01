@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "status": "four_actual_input_gpu_diagnostic_pairs_prepared_cloud_unexecuted",
+  "status": "owner_reported_four_gpu_diagnostics_verified_formal_runner_prepared",
   "models": [
     "qwen3_8b",
     "mistral7b"
@@ -30,6 +30,13 @@
   "guide": "docs/76_lamp8b_probe_protocol.md",
   "training_ready": false,
   "formal_new_trainings": 12,
-  "formal_runner": "pending_actual_four_gpu_diagnostic_results_and_complete_evaluation_protocol",
-  "limits": "CPU native lengths and tests do not prove GPU fit or formal training completion; original4B science and corpus_score statistics untouched."
+  "formal_runner": "scripts/cloud/run_lamp8b_campaign.sh, full on-cloud receipt recheck required by prepare",
+  "limits": "CPU native lengths and tests do not prove GPU fit or formal training completion; original4B science and corpus_score statistics untouched.",
+  "reported_peak_allocated_gib": {
+    "qwen3_8b_none": 17.052858352661133,
+    "qwen3_8b_nf4": 9.926641464233398,
+    "mistral7b_none": 14.56766653060913,
+    "mistral7b_nf4": 6.625247955322266
+  },
+  "cloud_receipts_independently_imported_local": false
 }

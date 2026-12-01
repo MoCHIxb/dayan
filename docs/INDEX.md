@@ -52,3 +52,5 @@
 - [75 LaMP两基座私有数据及原生预算准备](75_lamp8b_data_preparation.md)
 
 - [76 LaMP两基座实际输入GPU诊断](76_lamp8b_probe_protocol.md)
+
+- [77 两基座LaMP正式12训练与完整CPU评价](77_lamp8b_campaign_protocol.md)

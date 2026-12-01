@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-01",
+  "status": "formal12_runner_prepared_cloud_unexecuted",
+  "owner_reported_diagnostic_status": "four_lamp_diagnostic_receipts_verified_not_formal_training",
+  "receipt_reaudit_required_on_cloud_prepare": true,
+  "trainings": 12,
+  "models": [
+    "qwen3_8b",
+    "mistral7b"
+  ],
+  "precisions": [
+    "none",
+    "nf4"
+  ],
+  "optimization_seeds": [
+    20261113,
+    20261117,
+    20261123
+  ],
+  "train": 500,
+  "dev": 1500,
+  "test": 1496,
+  "updates": 128,
+  "full_dev_evaluations_each_train": 8,
+  "baseline_full1496_generations": 8,
+  "adapter_full1496_generations": 24,
+  "selected_full1500_dev": 12,
+  "gpu_stages": 68,
+  "cpu_jobs": 54,
+  "original_corpus_bootstrap_jobs": 18,
+  "bootstrap_resamples": 2000,
+  "roberta_large_cached_snapshot": "722cf37b1afa9454edce342e7895e588b6ff1d59",
+  "roberta_assets_and_rescale_table_locally_hashed": true,
+  "cpu_new_tests_passed": 16,
+  "cpu_full_regression_tests_passed": 270,
+  "guide": "docs/77_lamp8b_campaign_protocol.md",
+  "entry": "scripts/cloud/run_lamp8b_campaign.sh",
+  "local_completion": "scripts/analyze_lamp8b_campaign.py",
+  "storage": "Trainer best/latest full state and12 selected adapters retained, conservative free-disk precheck; no automatic cleanup",
+  "limits": "No formal cloud training/generation or CPU semantic/bootstrap completion claimed. Diagnostic outputs are owner terminal reports, actual source receipts rechecked on cloud. No original4B science/data/results or corpus_score algorithm changes, no local causal-model run."
+}

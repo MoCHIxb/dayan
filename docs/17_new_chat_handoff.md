@@ -361,3 +361,15 @@ LaMP两模型完整6992次原生编码无issues；最大完整序列均801。Qwe
 新增76号、configs/lamp8b_followup_v1/protocol.json、gpu_probe_lamp8b.py/cloud入口：四组Qwen/Mistral×BF16/NF4，r16/a32。各自重新编码全部500训练并选最长两条真实记录，独立step1保存adapter/optimizer/scheduler/Torch CPU-CUDA/Python-NumPy RNG及trainer状态，新进程恢复step2、有限loss/梯度并生成128，生成cache开启。默认plan或缺--execute不执行，run --execute才串行GPU；共享旧pipeline/GPU锁，失败留现场，不重试旧目录。verify核验七类必需状态、适配器r16/a32/目标模块、两条长度、两次有限loss/资源、生成哈希/来源/长度及模型资产原文件关联。诊断只用train，不合成padding或训练test，不冒充正式12训练/全1496测试/无中断数值等价。training_ready仍false。需要所有者云端run/verify回报后继续正式12训练及完整评价协议/runner，不自动启动后续长队列。
 
 新增8项CPU测试含原生完整覆盖/超长拒绝、默认不执行、最长真实记录选择、原诊断科学体AST一致、状态篡改/缺失拒绝等；完整254项CPU回归通过。旧gpu_probe_research/grid及20/24/65/66/69/74、新已完成科学实现均未修改。结果和CPU检查不证明云端GPU已通过，本地未运行模型。旧项目未提交论文草稿和其他工作区改动继续保留。
+
+## 2026-12-01 LaMP四组GPU诊断通过回报，正式12训练与完整CPU评价已备好
+
+所有者终端474f845的run/verify已回报all_conditions=true及four_lamp_diagnostic_receipts_verified_not_formal_training；Qwen BF16/NF4峰值17.0529/9.9266 GiB，Mistral14.5677/6.6252 GiB。只是终端回报，原四份诊断文件未导入本地；新prepare必须真实云端重核验四组全状态、来源和生成。training_ready=false表示正式训练未执行，不是诊断失败。旧76/探针/预算文件不修改。
+
+新增77号及独立lamp8b_campaign_v1：Qwen/Mistral×BF16/NF4×优化种子20261113/20261117/20261123=12训练，500真实记录，1536/128原生无截断，r16/a32/原七投影/lr1e-4/累积16/128步。每16步完整1500 dev，共8次，最早最低Trainer eval_loss选checkpoint，选中模型另做完整1500 token加权NLL/PPL。原始四文件精确复制，零合成/重检索；原数据和4B科学体/20/24/65/66/69/74保持。
+
+云端有限68阶段：8同精度基座画像/无画像全1496生成＋12训练＋24adapter全1496生成＋12选中完整1500 dev＋12独立GPU全状态/质量/输入/累计会话审计。沿用旧Trainer/全状态暂停恢复体，生成原生模板/greedy128/cache/batch1，不裁test。共用pipeline/GPU锁，不自动重试，暂停等16步checkpoint或完整1496条件结束。save_total_limit2保留最佳/最近全状态及12adapter，不自动删除；按可训练参数预算预查剩余空间，估算非保证。GPU完成标记complete_lamp8b_gpu_evidence_cpu_pending，绝不视整个实验/课题完成。package导出32完整预测、12dev逐条loss、曲线/metadata/68收据/累计会话JSON，不带权重optimizer。
+
+本地analyze_lamp8b_campaign.py后续54项：12原bertscore_eval（roberta-large/参考IDF/rescale/batch32/2000/seed20251206）、12原analyze_predictions错误分层、12原43/1453精确复制诊断、12原paired_bootstrap四条件2×2、6同模型同种子NF4对BF16有画像原paired_adapter_comparison。BLEU/chrF每次仍原corpus_score，无句分数均值替代；三种子不池化为4488题，名义区间不校正多重比较/跨0非等效。GPU68/CPU两阶段分开，完成需54收据与完整原始评价。CPU强制CUDA空、HF离线，旧统计脚本/输出不重算覆盖；正常暂停等当前原统计任务结束，失败不重试，诊断后显式--resume --retry-failed只以新attempt重做失败项且保留旧日志/半成品。
+
+本地现有roberta-large snapshot722cf37b1afa9454edce342e7895e588b6ff1d59，六缓存文件/权重与BERTScore源码rescale表已只读哈希，未加载模型。16项新增CPU专项覆盖12/68/54任务、真实字节视图、原Trainer/画像函数AST、全1496与1500 NLL重算及拒绝部分覆盖、暂停/磁盘/包路径/原bootstrap预算，完整270项通过。云端正式12训练/32生成和本地54任务仍待实际执行，不虚构结果。原工作区未提交报告草稿及其他改动保留；无本地因果模型运行、付费judge/盲评/通用矩阵或旧队列恢复。

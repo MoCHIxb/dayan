@@ -326,3 +326,10 @@ cloud/run_research_banking.sh check核验已有CPUv3、九项GPU诊断原收据�
 ## 2026-11-30 样本量prepare的intent元数据修复
 
 所有者粘贴f490cd4云端prepare报KeyError:intent，位置为source_rows，早于新数据目录创建/配置物化和任何GPU训练。原因：verify_prepared返回模型用标准字段，丢弃intent/provenance；构建器误用其返回值做元数据统计。只改独立research_sample_size.py：先原校验，再读原JSONL保留元数据；verify_data同样处理。旧验证器、冻结445源码、69科学协议和数据/标签/预算不变。新增真实验证器回归，并在临时目录使用现有真实BANKING77原500记录完成50/100/200构建/审核，100dev/400test原字节不变。211项CPU测试通过（5跳过），云端修复后结果仍待回报。无需删除目录或run --resume，pull后重新prepare，核验通过才首次run。失败粘贴和哈希私有保存experiments/maintenance_20261130；操作说明docs/71_sample_size_prepare_recovery.md。
+
+
+## 2026-12-01 云端只读CPU分析入口
+
+所有者已回报补充complete_sample_size60_audited（45新增+15复用），results SHA6296a64b95b9d3a49499db7352257d65e7b5160a73e1acc9491c20b69c4ea1f0，GPU空闲；尚未导入本地补充原文件。主体轨迹太大，所有者要求改为云端脚本分析。新增analyze_cloud_evidence.py和cloud/analyze_evidence_cpu.sh，72号说明。默认scope all只读核验主体445+新增45（规模结果60含复用）；原manifest/输入/收据、删前账本、128步曲线与8dev、最佳/终点元数据、400预测ID/参考和严格评分、两轮分组重聚合及12LLM基线。模型文件SHA流式读取一次缓存，不加载Torch/模型、无GPU训练/生成/新bootstrap，不调用会改写原状态的旧report入口。只写新experiments/cloud_analysis_v1时间目录，失败保留，不自动重试。
+
+导出main/sample cells CSV、490唯一run的数值曲线gzip、固定18组同种子描述性差值、异常原因计数（不导出原文/测试ID）、原结果复核副本及哈希清单到小tar.gz。500 TF-IDF基线重算对照原件，另增50/100/200同冻结算法CPU参照，明确新描述性而非历史冻结结果。检修不完整成本排除并标有效种子数，质量保留；Phi int8异常只按原预测诊断，不凭格式/子串推语义正确或确定根因。已精简权重无法重放，小包不是完整原件备份，原云盘证据不删除。新增11项隔离CPU回归含完整单run与最终打包，222项全回归通过（5跳过）；尚未在云端运行本分析，不宣称实际核验完成。

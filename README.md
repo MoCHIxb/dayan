@@ -39,3 +39,8 @@
 ### 三基座BF16样本量补充（2026-11-29）
 
 [协议与云端命令](docs/69_sample_size_protocol.md)：50/100/200/500条、三基座各5种子，固定r16/alpha32；新增45训练并逐证据复用原15组500条。独立入口 `bash scripts/cloud/run_sample_size_4090.sh prepare`，核验后 `run`；输出在 `experiments/research_sample_size_v1`。本地仅CPU隔离测试，不声明云端已运行。
+
+
+### 云端CPU证据分析
+
+完整轨迹可留在云端，使用 `bash scripts/cloud/analyze_evidence_cpu.sh run --scope all` 核验主体445组及新增45组，生成不含原文/逐条预测/权重的小分析包。只读、无模型加载、无GPU训练；见[72号说明](docs/72_cloud_cpu_analysis.md)。

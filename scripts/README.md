@@ -24,3 +24,5 @@
 - 最新范围调度：cloud/run_reduced_backbones.sh，--scope all/qwen/comparators分别445/375/70。只选择原条件、复用原命令与有效收据；正常暂停后自动核验checkpoint，不修改原科学脚本或旧manifest。见68号。
 
 - `cloud/run_sample_size_4090.sh`：独立BF16 r16/alpha32三基座样本量补充；plan/prepare/check/run/pause/report，新增45组并验证复用15组500条；正常暂停后 `run --resume`。见docs/69_sample_size_protocol.md。
+
+- `cloud/analyze_evidence_cpu.sh`：主体与补充实验完成后的独立CPU审计/分析；导出数值曲线、质量资源表、异常计数及哈希小包，不加载模型、不更改旧证据，见docs/72_cloud_cpu_analysis.md。

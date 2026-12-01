@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-01",
+  "status": "cpu_fixture_tests_passed_cloud_run_pending",
+  "entry": "scripts/cloud/analyze_evidence_cpu.sh",
+  "scope": "all",
+  "main_trainings": 445,
+  "new_trainings": 45,
+  "sample_conditions_including_reuse": 60,
+  "model_loading": false,
+  "gpu_execution": false,
+  "modifies_frozen_experiments": false,
+  "bootstrap_added": false,
+  "original_full_evidence_local_import": false,
+  "cloud_supplement_completion": "owner_reported_complete_sample_size60_audited",
+  "outputs": "small aggregate/curve/hash archive; original evidence remains on owner persistent storage"
+}

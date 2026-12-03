@@ -1,131 +1,147 @@
 {
-  "date": "2026-11-02",
-  "stage": "local_peft_closure_complete",
-  "completed_new_trainings": 9,
-  "reused_control_trainings": 3,
-  "completed_test_generations": 20,
-  "completed_auxiliary_sets": 9,
-  "completed_original_bootstrap_tasks": 18,
-  "planned_original_bootstrap_tasks": 18,
-  "objective_supplement_conditions": 28,
-  "independent_final_audit": "passed",
-  "monitor": "DELETED_AFTER_COMPLETION",
-  "gpu_work": "complete; not restarted",
-  "cloud_experiment": "not started",
+  "date": "2026-12-03",
+  "stage": "research_experiments_complete_report_delivery",
+  "current_cloud_unique_trainings": 514,
+  "lamp_cpu_jobs_complete": 54,
+  "lamp_final_results_sha256": "eb458ead7a0b3612b5d73d9c5ce7b7396465382f01076c182731e7b07f705b98",
+  "gpu_work": "complete; no new GPU tasks",
+  "guide": "docs/79_low_resource_adaptation_guide.md",
+  "results": "results/completed_research_summary.json",
+  "delivery": "results/project_delivery.json",
   "remaining": [
-    "explicit Linux/RTX4090 128-step example run when server ready; separate output",
-    "original platform reproduction remains separate and unexecuted",
-    "code license decision and formal release acceptance"
+    "owner review and cover identity fields",
+    "code license if formal release desired",
+    "subjective and general-ability validation deferred, not completion claims"
   ],
-  "verified_at": "2026-11-02T17:09:27+0800",
-  "framework": {
-    "stage": "local_gpu_two_task_examples_verified",
-    "goal": "consumer_gpu_developer_repository_and_method_guide",
-    "first_case": "three_domain_text_response_safety_review",
-    "frontend": "optional_not_required",
-    "personal_material": "existing DiaSafety and BeaverTails labels; no VLM-project data",
-    "plan": "docs/32_framework_master_plan.md",
-    "training_restarted": false,
-    "guide": "docs/33_developer_framework_guide.md",
-    "new_gpu_end_to_end": "passed_32_steps_full_pause_resume_and_test",
-    "delivery_evidence": "results/framework_delivery.json",
-    "cpu_tests": 60,
-    "ai_safety_source_audit": "results/text_safety_data_verification.json",
-    "ai_safety_data_status": "source_verified_and_byte_reproduced",
-    "ai_safety_cloud_training": "not_started",
-    "source_audit_cpu_tests": {
-      "total": 63,
-      "passed": 63,
-      "note": "aggregate source audit and prior guards; no GPU training"
-    },
-    "current_example_guide": "docs/35_three_domain_text_safety.md",
-    "current_data": "examples/text_safety_v1",
-    "text_safety_delivery": "results/text_safety_delivery.json",
-    "latest_cpu_tests": 101,
-    "local_gpu_validation": "results/local_text_safety_validation.json",
-    "local_gpu_guide": "docs/36_local_framework_validation.md",
-    "latest_iteration": "results/sms_spam_results.json"
-  },
-  "last_iteration_updated": "2026-11-14",
-  "second_domain_iteration": {
-    "date": "2026-11-03",
-    "status": "complete_second_domain_framework_validation",
-    "report": "results/sms_spam_results.json",
-    "guide": "docs/38_sms_spam_results.md",
-    "gpu_work": "complete_do_not_rerun",
-    "tests": 83
-  },
-  "cloud_preparation": {
-    "status": "cpu_assets_verified_linux4090_training_unexecuted",
-    "guide": "docs/39_cloud_4090_sms_guide.md",
-    "config": "configs/cloud_sms_spam_v1/qwen3_4b.json",
-    "output": "experiments/cloud_sms_spam_v1/run",
-    "scope": "one SMS 128-step platform reproduction; no old LaMP matrix",
-    "local_tests": 87
-  },
-  "workspace_maintenance": {
-    "status": "cleanup_completed_and_preserved_assets_verified",
-    "report": "results/workspace_cleanup_20261103.json",
-    "guide": "docs/40_workspace_maintenance.md"
-  },
-  "paper_and_framework_iteration": {
-    "status": "completed_cpu_framework_iteration_and_paper_draft",
-    "evidence": "results/framework_iteration_20261104.json",
-    "guide": "docs/41_framework_iteration.md",
-    "paper_draft": "docs/42_paper_draft.md",
-    "tables": "docs/44_paper_tables.md",
-    "cpu_tests_passed": 91
-  },
-  "current_scope": {
-    "framework": "IntentTune",
-    "domain": "customer_service_intent_recognition",
-    "dataset": "BANKING77 card10",
-    "master_plan": "docs/45_intenttune_plan.md",
-    "protocol": "docs/46_banking77_protocol.md",
-    "cloud_guide": "docs/47_autodl3090_intenttune.md",
-    "hardware": "AutoDL Linux RTX3090",
-    "model_experiments": "cloud_reported_complete_aggregate_independently_verified",
-    "data_status": "source_verified_and_14_files_byte_reproduced",
-    "safety_expansion": "paused",
-    "formal_open_source_release": "not_required_now",
-    "code_license": "unassigned_not_blocking",
-    "preparation": "results/banking77_preparation.json",
-    "tests": {
-      "total": 113,
-      "passed": 113,
-      "date": "2026-11-14"
-    },
-    "download_recovery": {
-      "report": "results/intenttune_download_recovery.json",
-      "cloud_status": "partial_model_download_failed_no_training",
-      "tests_passed": 108,
-      "note": "historical failed-download snapshot; later recovered and completed cloud run"
-    },
-    "result": "results/banking77_card10_results.json",
-    "analysis": "docs/49_banking77_results.md",
-    "raw_import": "experiments/intenttune_banking77_v1/imported_cloud/results.json",
-    "verification_scope": "aggregate metrics and local frozen assets; cloud original files not imported",
-    "next_work": [
-      "preserve private cloud predictions/checkpoints/stage receipts",
-      "author review of paper; independent protocol before model extension"
-    ]
-  },
-  "current_research_scope": {
-    "date": "2026-11-16",
-    "status": "objective_realignment_only_no_cloud_model_runs",
-    "plan": "docs/55_research_realignment.md",
-    "priority": [
-      "cross_backbone_peft_quality_resource_comparison",
-      "multidimensional_objective_and_subjective_evaluation"
+  "historical_snapshot": {
+    "date": "2026-11-02",
+    "stage": "local_peft_closure_complete",
+    "completed_new_trainings": 9,
+    "reused_control_trainings": 3,
+    "completed_test_generations": 20,
+    "completed_auxiliary_sets": 9,
+    "completed_original_bootstrap_tasks": 18,
+    "planned_original_bootstrap_tasks": 18,
+    "objective_supplement_conditions": 28,
+    "independent_final_audit": "passed",
+    "monitor": "DELETED_AFTER_COMPLETION",
+    "gpu_work": "complete; not restarted",
+    "cloud_experiment": "not started",
+    "remaining": [
+      "explicit Linux/RTX4090 128-step example run when server ready; separate output",
+      "original platform reproduction remains separate and unexecuted",
+      "code license decision and formal release acceptance"
     ],
-    "primary_candidates": [
-      "Qwen/Qwen3-8B",
-      "mistralai/Mistral-7B-Instruct-v0.3"
-    ],
-    "framework_as_main_contribution": false,
-    "previous_scope_fields": "historical snapshots superseded by current_research_scope",
-    "old_82_run_queue": "withdrawn_from_current_plan",
-    "gpu_started": false,
-    "cpu_tests": 125
+    "verified_at": "2026-11-02T17:09:27+0800",
+    "framework": {
+      "stage": "local_gpu_two_task_examples_verified",
+      "goal": "consumer_gpu_developer_repository_and_method_guide",
+      "first_case": "three_domain_text_response_safety_review",
+      "frontend": "optional_not_required",
+      "personal_material": "existing DiaSafety and BeaverTails labels; no VLM-project data",
+      "plan": "docs/32_framework_master_plan.md",
+      "training_restarted": false,
+      "guide": "docs/33_developer_framework_guide.md",
+      "new_gpu_end_to_end": "passed_32_steps_full_pause_resume_and_test",
+      "delivery_evidence": "results/framework_delivery.json",
+      "cpu_tests": 60,
+      "ai_safety_source_audit": "results/text_safety_data_verification.json",
+      "ai_safety_data_status": "source_verified_and_byte_reproduced",
+      "ai_safety_cloud_training": "not_started",
+      "source_audit_cpu_tests": {
+        "total": 63,
+        "passed": 63,
+        "note": "aggregate source audit and prior guards; no GPU training"
+      },
+      "current_example_guide": "docs/35_three_domain_text_safety.md",
+      "current_data": "examples/text_safety_v1",
+      "text_safety_delivery": "results/text_safety_delivery.json",
+      "latest_cpu_tests": 101,
+      "local_gpu_validation": "results/local_text_safety_validation.json",
+      "local_gpu_guide": "docs/36_local_framework_validation.md",
+      "latest_iteration": "results/sms_spam_results.json"
+    },
+    "last_iteration_updated": "2026-11-14",
+    "second_domain_iteration": {
+      "date": "2026-11-03",
+      "status": "complete_second_domain_framework_validation",
+      "report": "results/sms_spam_results.json",
+      "guide": "docs/38_sms_spam_results.md",
+      "gpu_work": "complete_do_not_rerun",
+      "tests": 83
+    },
+    "cloud_preparation": {
+      "status": "cpu_assets_verified_linux4090_training_unexecuted",
+      "guide": "docs/39_cloud_4090_sms_guide.md",
+      "config": "configs/cloud_sms_spam_v1/qwen3_4b.json",
+      "output": "experiments/cloud_sms_spam_v1/run",
+      "scope": "one SMS 128-step platform reproduction; no old LaMP matrix",
+      "local_tests": 87
+    },
+    "workspace_maintenance": {
+      "status": "cleanup_completed_and_preserved_assets_verified",
+      "report": "results/workspace_cleanup_20261103.json",
+      "guide": "docs/40_workspace_maintenance.md"
+    },
+    "paper_and_framework_iteration": {
+      "status": "completed_cpu_framework_iteration_and_paper_draft",
+      "evidence": "results/framework_iteration_20261104.json",
+      "guide": "docs/41_framework_iteration.md",
+      "paper_draft": "docs/42_paper_draft.md",
+      "tables": "docs/44_paper_tables.md",
+      "cpu_tests_passed": 91
+    },
+    "current_scope": {
+      "framework": "IntentTune",
+      "domain": "customer_service_intent_recognition",
+      "dataset": "BANKING77 card10",
+      "master_plan": "docs/45_intenttune_plan.md",
+      "protocol": "docs/46_banking77_protocol.md",
+      "cloud_guide": "docs/47_autodl3090_intenttune.md",
+      "hardware": "AutoDL Linux RTX3090",
+      "model_experiments": "cloud_reported_complete_aggregate_independently_verified",
+      "data_status": "source_verified_and_14_files_byte_reproduced",
+      "safety_expansion": "paused",
+      "formal_open_source_release": "not_required_now",
+      "code_license": "unassigned_not_blocking",
+      "preparation": "results/banking77_preparation.json",
+      "tests": {
+        "total": 113,
+        "passed": 113,
+        "date": "2026-11-14"
+      },
+      "download_recovery": {
+        "report": "results/intenttune_download_recovery.json",
+        "cloud_status": "partial_model_download_failed_no_training",
+        "tests_passed": 108,
+        "note": "historical failed-download snapshot; later recovered and completed cloud run"
+      },
+      "result": "results/banking77_card10_results.json",
+      "analysis": "docs/49_banking77_results.md",
+      "raw_import": "experiments/intenttune_banking77_v1/imported_cloud/results.json",
+      "verification_scope": "aggregate metrics and local frozen assets; cloud original files not imported",
+      "next_work": [
+        "preserve private cloud predictions/checkpoints/stage receipts",
+        "author review of paper; independent protocol before model extension"
+      ]
+    },
+    "current_research_scope": {
+      "date": "2026-11-16",
+      "status": "objective_realignment_only_no_cloud_model_runs",
+      "plan": "docs/55_research_realignment.md",
+      "priority": [
+        "cross_backbone_peft_quality_resource_comparison",
+        "multidimensional_objective_and_subjective_evaluation"
+      ],
+      "primary_candidates": [
+        "Qwen/Qwen3-8B",
+        "mistralai/Mistral-7B-Instruct-v0.3"
+      ],
+      "framework_as_main_contribution": false,
+      "previous_scope_fields": "historical snapshots superseded by current_research_scope",
+      "old_82_run_queue": "withdrawn_from_current_plan",
+      "gpu_started": false,
+      "cpu_tests": 125
+    }
   }
 }

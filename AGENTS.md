@@ -1,3 +1,9 @@
+# Latest owner-authorized closure, 2026-12-03
+
+Research-first scope supersedes old IntentTune/framework-primary notes below. BANKING445 plus45 new sample-size and12 real-data resampling trainings, plus12 Qwen/Mistral LaMP trainings:514 unique current cloud trainings. LaMP GPU32 complete1496 generations/12 complete1500 dev and54 local CPU jobs, including18 original2000-resample corpus-score bootstraps, are complete and receipt-audited. See docs/78_completed_experiment_analysis.md,79_low_resource_adaptation_guide.md,80_project_delivery.md and results/project_delivery.json. Current work is interpretation, project report and repository delivery, not more training. No completed queue or postponed1125/old6 runs may restart automatically. Preserve original scientific code/protocols/statistics, cloud originals and private data/predictions/weights. Report is an undergraduate research project report with cover, without declarations/thanks/achievements. Code license unassigned; human/paid judge/large general matrix remain deferred. Do not infer deep personal style, factual correctness, no forgetting or quantization equivalence from automatic scores.
+
+## Historical instructions, preserved
+
 # Project instructions
 
 - The opening proposal and latest owner instructions govern scope. Current scope is IntentTune for customer-service intent recognition: read docs/45_intenttune_plan.md, docs/46_banking77_protocol.md, docs/47_autodl3090_intenttune.md, docs/48_banking77_data_card.md and docs/17_new_chat_handoff.md. Earlier 32/35/37/38 documents preserve historical rationale/results; they cannot override newer owner instructions.

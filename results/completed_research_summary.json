@@ -1,0 +1,4918 @@
+{
+  "date": "2026-12-03",
+  "status": "completed_campaigns_interpreted",
+  "scope": "Research-first cross-backbone PEFT, real small samples, objective multidimensional evaluation",
+  "banking": {
+    "main_unique_trainings": 445,
+    "new_sample_size_trainings": 45,
+    "data_resampling_trainings": 12,
+    "total_unique_trainings": 502,
+    "card10_only": true,
+    "train_sizes": [
+      50,
+      100,
+      200,
+      500
+    ],
+    "dev": 100,
+    "test": 400,
+    "cells": {
+      "main_cells": [
+        {
+          "model": "mistral7b",
+          "precision": "int8",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9433981520863604",
+          "macro_f1_sample_sd": "0.01841645168420707",
+          "accuracy_mean": "0.944",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.775",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "33.7274939821028",
+          "peak_allocated_gib_mean": "9.809642219543457"
+        },
+        {
+          "model": "mistral7b",
+          "precision": "nf4",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9503691370756375",
+          "macro_f1_sample_sd": "0.0047850399097011855",
+          "accuracy_mean": "0.95",
+          "invalid_rate_mean": "0.001",
+          "minimum_class_recall_mean": "0.845",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "23.012500780269427",
+          "peak_allocated_gib_mean": "5.57754602432251"
+        },
+        {
+          "model": "mistral7b",
+          "precision": "none",
+          "rank": "8",
+          "alpha": "16",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9537781951778137",
+          "macro_f1_sample_sd": "0.007925470551319128",
+          "accuracy_mean": "0.954",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.85",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "17.195739748320385",
+          "peak_allocated_gib_mean": "14.043200588226318"
+        },
+        {
+          "model": "mistral7b",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "16",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9487785557560533",
+          "macro_f1_sample_sd": "0.011322005578891596",
+          "accuracy_mean": "0.949",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.84",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "17.495645873159713",
+          "peak_allocated_gib_mean": "14.394763088226318"
+        },
+        {
+          "model": "mistral7b",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.950179920444462",
+          "macro_f1_sample_sd": "0.006082400069126828",
+          "accuracy_mean": "0.95",
+          "invalid_rate_mean": "0.0005",
+          "minimum_class_recall_mean": "0.85",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "17.529810976230074",
+          "peak_allocated_gib_mean": "14.394763088226318"
+        },
+        {
+          "model": "mistral7b",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "64",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9456399173962685",
+          "macro_f1_sample_sd": "0.009058795162477349",
+          "accuracy_mean": "0.946",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.81",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "17.45120307806918",
+          "peak_allocated_gib_mean": "14.394763088226318"
+        },
+        {
+          "model": "mistral7b",
+          "precision": "none",
+          "rank": "32",
+          "alpha": "64",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9546929078698028",
+          "macro_f1_sample_sd": "0.009263097216411796",
+          "accuracy_mean": "0.9545",
+          "invalid_rate_mean": "0.0005",
+          "minimum_class_recall_mean": "0.86",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "17.84717427329626",
+          "peak_allocated_gib_mean": "15.155585384368896"
+        },
+        {
+          "model": "phi4mini",
+          "precision": "int8",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9377387724613836",
+          "macro_f1_sample_sd": "0.007099894829774934",
+          "accuracy_mean": "0.9375",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.835",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "20.613826434006526",
+          "peak_allocated_gib_mean": "7.854048824310302"
+        },
+        {
+          "model": "phi4mini",
+          "precision": "nf4",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9388136795126498",
+          "macro_f1_sample_sd": "0.005205284117290918",
+          "accuracy_mean": "0.9385",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.8150000000000001",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "16.5886479399233",
+          "peak_allocated_gib_mean": "6.012137603759766"
+        },
+        {
+          "model": "phi4mini",
+          "precision": "none",
+          "rank": "8",
+          "alpha": "16",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9359143724915029",
+          "macro_f1_sample_sd": "0.005162503742059265",
+          "accuracy_mean": "0.9355",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.85",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "13.942411376700038",
+          "peak_allocated_gib_mean": "7.962384223937988"
+        },
+        {
+          "model": "phi4mini",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "16",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9320678029815581",
+          "macro_f1_sample_sd": "0.008073077349532491",
+          "accuracy_mean": "0.9315",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.845",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "13.892704382423156",
+          "peak_allocated_gib_mean": "8.134259223937988"
+        },
+        {
+          "model": "phi4mini",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9402498972806618",
+          "macro_f1_sample_sd": "0.007118616433680764",
+          "accuracy_mean": "0.9400000000000001",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.835",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "13.960996107766793",
+          "peak_allocated_gib_mean": "8.134259223937988"
+        },
+        {
+          "model": "phi4mini",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "64",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9455708225492525",
+          "macro_f1_sample_sd": "0.0054497513106147805",
+          "accuracy_mean": "0.9455",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.835",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "14.391320665513243",
+          "peak_allocated_gib_mean": "8.134259223937988"
+        },
+        {
+          "model": "phi4mini",
+          "precision": "none",
+          "rank": "32",
+          "alpha": "64",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.942990626216181",
+          "macro_f1_sample_sd": "0.008327741657447492",
+          "accuracy_mean": "0.943",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.835",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "13.860042796949857",
+          "peak_allocated_gib_mean": "8.486050605773926"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "4",
+          "alpha": "8",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9368797610378488",
+          "macro_f1_sample_sd": "0.0032906680260166026",
+          "accuracy_mean": "0.9365",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.865",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "41.070033566823305",
+          "peak_allocated_gib_mean": "13.708065128326416"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "4",
+          "alpha": "16",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9345092238189945",
+          "macro_f1_sample_sd": "0.006602539397735012",
+          "accuracy_mean": "0.9345",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.835",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "40.574030754250124",
+          "peak_allocated_gib_mean": "13.706942653656006"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "4",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9321299885837488",
+          "macro_f1_sample_sd": "0.004287497440072653",
+          "accuracy_mean": "0.932",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.82",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "41.21179712423317",
+          "peak_allocated_gib_mean": "13.706980800628662"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "4",
+          "alpha": "64",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9371334800522861",
+          "macro_f1_sample_sd": "0.005972146217230461",
+          "accuracy_mean": "0.9369999999999999",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.8099999999999999",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "40.4932075706233",
+          "peak_allocated_gib_mean": "13.706677341461182"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "4",
+          "alpha": "128",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9396750880937369",
+          "macro_f1_sample_sd": "0.008977311792432635",
+          "accuracy_mean": "0.9400000000000001",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.81",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "39.88475968325996",
+          "peak_allocated_gib_mean": "13.70589838027954"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "8",
+          "alpha": "8",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9373848161342273",
+          "macro_f1_sample_sd": "0.0027518443306788916",
+          "accuracy_mean": "0.9369999999999999",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.865",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "41.646786100456566",
+          "peak_allocated_gib_mean": "13.871106147766113"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "8",
+          "alpha": "16",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9377574062095348",
+          "macro_f1_sample_sd": "0.0030964111891063207",
+          "accuracy_mean": "0.9375",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.86",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "40.97605902467641",
+          "peak_allocated_gib_mean": "13.869813060760498"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "8",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9342188003786704",
+          "macro_f1_sample_sd": "0.004077376008870367",
+          "accuracy_mean": "0.934",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.83",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "41.19122411623287",
+          "peak_allocated_gib_mean": "13.871412181854248"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "8",
+          "alpha": "64",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.93807564030007",
+          "macro_f1_sample_sd": "0.01047450713675173",
+          "accuracy_mean": "0.9380000000000001",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.8",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "41.17223982584333",
+          "peak_allocated_gib_mean": "13.869497776031494"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "8",
+          "alpha": "128",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9345572449139389",
+          "macro_f1_sample_sd": "0.015005821623966437",
+          "accuracy_mean": "0.935",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.795",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "43.11059111469988",
+          "peak_allocated_gib_mean": "13.8686674118042"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "16",
+          "alpha": "8",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9333939643363779",
+          "macro_f1_sample_sd": "0.004366846729324191",
+          "accuracy_mean": "0.933",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.845",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "40.00354176627627",
+          "peak_allocated_gib_mean": "14.20482759475708"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "16",
+          "alpha": "16",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9373018715476019",
+          "macro_f1_sample_sd": "0.003228903667120424",
+          "accuracy_mean": "0.9369999999999999",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.875",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "39.51557828531348",
+          "peak_allocated_gib_mean": "14.203097724914551"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9316867996145127",
+          "macro_f1_sample_sd": "0.006451822960890114",
+          "accuracy_mean": "0.9315",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.815",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "41.18468325345331",
+          "peak_allocated_gib_mean": "14.203423404693604"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "16",
+          "alpha": "64",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9365630454942669",
+          "macro_f1_sample_sd": "0.004092865948065208",
+          "accuracy_mean": "0.9365",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.8",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "40.139820001489916",
+          "peak_allocated_gib_mean": "14.202777290344239"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "16",
+          "alpha": "128",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9418650102983939",
+          "macro_f1_sample_sd": "0.009351752449341385",
+          "accuracy_mean": "0.9420000000000001",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.845",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "40.32690151522964",
+          "peak_allocated_gib_mean": "14.202211284637452"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "32",
+          "alpha": "8",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.928607565291633",
+          "macro_f1_sample_sd": "0.0033369350214456145",
+          "accuracy_mean": "0.928",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.855",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "38.33655007284717",
+          "peak_allocated_gib_mean": "15.00742130279541"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "32",
+          "alpha": "16",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9311318931248662",
+          "macro_f1_sample_sd": "0.0076950980407078165",
+          "accuracy_mean": "0.931",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.835",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "38.79208757482625",
+          "peak_allocated_gib_mean": "15.004899978637695"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "32",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9357529895081498",
+          "macro_f1_sample_sd": "0.0033278225233504865",
+          "accuracy_mean": "0.9355",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.825",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "39.35508921075612",
+          "peak_allocated_gib_mean": "15.006119060516358"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "32",
+          "alpha": "64",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9339617028964189",
+          "macro_f1_sample_sd": "0.009275031159322503",
+          "accuracy_mean": "0.934",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.785",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "39.03012428615359",
+          "peak_allocated_gib_mean": "15.005278491973877"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "32",
+          "alpha": "128",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9466933275107327",
+          "macro_f1_sample_sd": "0.002780930518034035",
+          "accuracy_mean": "0.9465",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.86",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "38.061535745646104",
+          "peak_allocated_gib_mean": "15.005155563354492"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "64",
+          "alpha": "8",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9240859368012843",
+          "macro_f1_sample_sd": "0.00499276721338422",
+          "accuracy_mean": "0.9235",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.86",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "40.5803792659364",
+          "peak_allocated_gib_mean": "16.51512804031372"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "64",
+          "alpha": "16",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9323197964564283",
+          "macro_f1_sample_sd": "0.003221300351439051",
+          "accuracy_mean": "0.932",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.855",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "39.40617216986682",
+          "peak_allocated_gib_mean": "16.511503505706788"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "64",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9367664957472924",
+          "macro_f1_sample_sd": "0.004594625146837681",
+          "accuracy_mean": "0.9365",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.86",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "38.77323720657306",
+          "peak_allocated_gib_mean": "16.51136245727539"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "64",
+          "alpha": "64",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9313446175044124",
+          "macro_f1_sample_sd": "0.009118892876498065",
+          "accuracy_mean": "0.9309999999999999",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.8049999999999999",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "39.06342014602308",
+          "peak_allocated_gib_mean": "16.511766338348387"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "int8",
+          "rank": "64",
+          "alpha": "128",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9418759639785697",
+          "macro_f1_sample_sd": "0.00682401960710105",
+          "accuracy_mean": "0.9415",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.855",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "39.5567181667701",
+          "peak_allocated_gib_mean": "16.510099506378175"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "4",
+          "alpha": "8",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9331458057228628",
+          "macro_f1_sample_sd": "0.005308125544012424",
+          "accuracy_mean": "0.933",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.835",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "29.158989149650054",
+          "peak_allocated_gib_mean": "9.929854679107667"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "4",
+          "alpha": "16",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.933542969560998",
+          "macro_f1_sample_sd": "0.004606485158135865",
+          "accuracy_mean": "0.9335",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.825",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "29.92375666165996",
+          "peak_allocated_gib_mean": "9.929854679107667"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "4",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.931194157458525",
+          "macro_f1_sample_sd": "0.0049331464356624985",
+          "accuracy_mean": "0.931",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.8",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "29.29014371296663",
+          "peak_allocated_gib_mean": "9.929854679107667"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "4",
+          "alpha": "64",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9337579666422534",
+          "macro_f1_sample_sd": "0.007792765081353481",
+          "accuracy_mean": "0.934",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.76",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "28.96292940266331",
+          "peak_allocated_gib_mean": "9.929854679107667"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "4",
+          "alpha": "128",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9372653872234146",
+          "macro_f1_sample_sd": "0.003023861114618593",
+          "accuracy_mean": "0.9375",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.82",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "30.345007645413304",
+          "peak_allocated_gib_mean": "9.929854679107667"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "8",
+          "alpha": "8",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9298811374535796",
+          "macro_f1_sample_sd": "0.0042589000807443395",
+          "accuracy_mean": "0.9295",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.845",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "30.671575038766704",
+          "peak_allocated_gib_mean": "10.092452335357667"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "8",
+          "alpha": "16",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9325685248033518",
+          "macro_f1_sample_sd": "0.005414421162212519",
+          "accuracy_mean": "0.9325",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.82",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "29.821543993509984",
+          "peak_allocated_gib_mean": "10.092452335357667"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "8",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9325562783734983",
+          "macro_f1_sample_sd": "0.0052599493059371765",
+          "accuracy_mean": "0.9325",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.795",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "30.49420494182336",
+          "peak_allocated_gib_mean": "10.092452335357667"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "8",
+          "alpha": "64",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9356768851822794",
+          "macro_f1_sample_sd": "0.009773525326943252",
+          "accuracy_mean": "0.9359999999999999",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.755",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "30.357743675779883",
+          "peak_allocated_gib_mean": "10.092452335357667"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "8",
+          "alpha": "128",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9400278065489697",
+          "macro_f1_sample_sd": "0.003878199897645637",
+          "accuracy_mean": "0.94",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.825",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "30.862879642020026",
+          "peak_allocated_gib_mean": "10.092452335357667"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "16",
+          "alpha": "8",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9294183422340478",
+          "macro_f1_sample_sd": "0.005865035249237693",
+          "accuracy_mean": "0.929",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.84",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "28.049650879016745",
+          "peak_allocated_gib_mean": "10.42622013092041"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "16",
+          "alpha": "16",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9315631383393111",
+          "macro_f1_sample_sd": "0.004763700952877998",
+          "accuracy_mean": "0.9315",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.82",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "28.32995859235331",
+          "peak_allocated_gib_mean": "10.42622013092041"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9310123250322102",
+          "macro_f1_sample_sd": "0.0051817031438616675",
+          "accuracy_mean": "0.931",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.78",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "27.86642406658997",
+          "peak_allocated_gib_mean": "10.42622013092041"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "16",
+          "alpha": "64",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9342850647704405",
+          "macro_f1_sample_sd": "0.006993110864908664",
+          "accuracy_mean": "0.9345",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.775",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "28.166346321380114",
+          "peak_allocated_gib_mean": "10.42622013092041"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "16",
+          "alpha": "128",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.94399738639079",
+          "macro_f1_sample_sd": "0.005732176197739709",
+          "accuracy_mean": "0.944",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.835",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "26.71662263536011",
+          "peak_allocated_gib_mean": "10.42622013092041"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "32",
+          "alpha": "8",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.931126333377536",
+          "macro_f1_sample_sd": "0.0032783109398489218",
+          "accuracy_mean": "0.9305",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.875",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "27.825167198696775",
+          "peak_allocated_gib_mean": "11.198365592956543"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "32",
+          "alpha": "16",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9317514385296621",
+          "macro_f1_sample_sd": "0.004635840858462778",
+          "accuracy_mean": "0.9315",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.835",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "29.452761920569852",
+          "peak_allocated_gib_mean": "11.198365592956543"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "32",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9341766268469949",
+          "macro_f1_sample_sd": "0.003873530516403872",
+          "accuracy_mean": "0.934",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.815",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "30.251601833203456",
+          "peak_allocated_gib_mean": "11.198365592956543"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "32",
+          "alpha": "64",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9302514053251421",
+          "macro_f1_sample_sd": "0.0053805185021079715",
+          "accuracy_mean": "0.93",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.795",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "29.88139629603315",
+          "peak_allocated_gib_mean": "11.198365592956543"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "32",
+          "alpha": "128",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9369496641767179",
+          "macro_f1_sample_sd": "0.005151747457033778",
+          "accuracy_mean": "0.9369999999999999",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.82",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "28.36942685820337",
+          "peak_allocated_gib_mean": "11.198365592956543"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "64",
+          "alpha": "8",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9275732401015729",
+          "macro_f1_sample_sd": "0.000997766713161363",
+          "accuracy_mean": "0.927",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.87",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "30.82756744901339",
+          "peak_allocated_gib_mean": "12.681205368041992"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "64",
+          "alpha": "16",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9332668709034383",
+          "macro_f1_sample_sd": "0.005304850906538387",
+          "accuracy_mean": "0.933",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.84",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "30.250481165783324",
+          "peak_allocated_gib_mean": "12.679566574096679"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "64",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9335764851026568",
+          "macro_f1_sample_sd": "0.0028398887382804164",
+          "accuracy_mean": "0.9335",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.81",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "29.595428603350108",
+          "peak_allocated_gib_mean": "12.685100746154784"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "64",
+          "alpha": "64",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9281235331462021",
+          "macro_f1_sample_sd": "0.006245439317040095",
+          "accuracy_mean": "0.928",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.77",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "30.95010002080351",
+          "peak_allocated_gib_mean": "12.682744789123536"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "nf4",
+          "rank": "64",
+          "alpha": "128",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9411710325149575",
+          "macro_f1_sample_sd": "0.005495094121966758",
+          "accuracy_mean": "0.941",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.83",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "30.629359273119867",
+          "peak_allocated_gib_mean": "12.686088180541992"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "4",
+          "alpha": "8",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.935802030485016",
+          "macro_f1_sample_sd": "0.004582655910938859",
+          "accuracy_mean": "0.9355",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.86",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "21.285438908829818",
+          "peak_allocated_gib_mean": "15.978918361663819"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "4",
+          "alpha": "16",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9337373798208115",
+          "macro_f1_sample_sd": "0.004355191958221199",
+          "accuracy_mean": "0.9335",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.825",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "22.265357252605416",
+          "peak_allocated_gib_mean": "15.978918361663819"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "4",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9303590868632337",
+          "macro_f1_sample_sd": "0.0045699373296904135",
+          "accuracy_mean": "0.93",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.8099999999999999",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "21.45972271338338",
+          "peak_allocated_gib_mean": "15.978918361663819"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "4",
+          "alpha": "64",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9371798388621899",
+          "macro_f1_sample_sd": "0.003141469065852491",
+          "accuracy_mean": "0.937",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.83",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "21.924263115337432",
+          "peak_allocated_gib_mean": "15.978918361663819"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "4",
+          "alpha": "128",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9407512673385982",
+          "macro_f1_sample_sd": "0.008972453031455014",
+          "accuracy_mean": "0.9405",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.845",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "21.960075264697274",
+          "peak_allocated_gib_mean": "15.978918361663819"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "8",
+          "alpha": "8",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9352388431093115",
+          "macro_f1_sample_sd": "0.0038645477083957772",
+          "accuracy_mean": "0.935",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.86",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "21.231086320837495",
+          "peak_allocated_gib_mean": "16.14151601791382"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "8",
+          "alpha": "16",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9387098852702268",
+          "macro_f1_sample_sd": "0.004831022245712099",
+          "accuracy_mean": "0.9385",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.85",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "21.2343821823628",
+          "peak_allocated_gib_mean": "16.14151601791382"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "8",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9315602691562811",
+          "macro_f1_sample_sd": "0.0017208151449974818",
+          "accuracy_mean": "0.9315",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.78",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "21.62197263864024",
+          "peak_allocated_gib_mean": "16.14151601791382"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "8",
+          "alpha": "64",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9375296205653635",
+          "macro_f1_sample_sd": "0.009920359006085032",
+          "accuracy_mean": "0.9375",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.8",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "21.227714162517028",
+          "peak_allocated_gib_mean": "16.14151601791382"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "8",
+          "alpha": "128",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9427289371582674",
+          "macro_f1_sample_sd": "0.009952877988159076",
+          "accuracy_mean": "0.9425",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.85",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "21.097959422423347",
+          "peak_allocated_gib_mean": "16.14151601791382"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "8",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9338014071368357",
+          "macro_f1_sample_sd": "0.002746495356143375",
+          "accuracy_mean": "0.9335",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.855",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "22.59323668257411",
+          "peak_allocated_gib_mean": "16.472767639160157"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "16",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9366838136214191",
+          "macro_f1_sample_sd": "0.004426821423259809",
+          "accuracy_mean": "0.9365",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.865",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "22.763799884001106",
+          "peak_allocated_gib_mean": "16.472767639160157"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9340641819777706",
+          "macro_f1_sample_sd": "0.006876362607168226",
+          "accuracy_mean": "0.934",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.8150000000000001",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "21.926484257746488",
+          "peak_allocated_gib_mean": "16.472767639160157"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "64",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9278718256494244",
+          "macro_f1_sample_sd": "0.008921448278666809",
+          "accuracy_mean": "0.9275",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.785",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "23.019662307954082",
+          "peak_allocated_gib_mean": "16.472767639160157"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "128",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9418152100101997",
+          "macro_f1_sample_sd": "0.010309897608983347",
+          "accuracy_mean": "0.9415",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.845",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "22.191773474536216",
+          "peak_allocated_gib_mean": "16.472767639160157"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "32",
+          "alpha": "8",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9304290525098379",
+          "macro_f1_sample_sd": "0.0029644375823937147",
+          "accuracy_mean": "0.93",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.85",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "21.45247955151756",
+          "peak_allocated_gib_mean": "17.277101135253908"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "32",
+          "alpha": "16",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9361678850130678",
+          "macro_f1_sample_sd": "0.001383102868249592",
+          "accuracy_mean": "0.936",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.865",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "22.059949142467232",
+          "peak_allocated_gib_mean": "17.277101135253908"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "32",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9320810619800309",
+          "macro_f1_sample_sd": "0.004921792742348865",
+          "accuracy_mean": "0.932",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.81",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "22.44803783149769",
+          "peak_allocated_gib_mean": "17.277101135253908"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "32",
+          "alpha": "64",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9287698859196175",
+          "macro_f1_sample_sd": "0.008779302527953347",
+          "accuracy_mean": "0.9285",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.795",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "21.52206108914688",
+          "peak_allocated_gib_mean": "17.277101135253908"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "32",
+          "alpha": "128",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.94465681293159",
+          "macro_f1_sample_sd": "0.004562938134540869",
+          "accuracy_mean": "0.9445",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.835",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "21.996720174976314",
+          "peak_allocated_gib_mean": "17.277101135253908"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "64",
+          "alpha": "8",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9250324214888183",
+          "macro_f1_sample_sd": "0.0019880099845538315",
+          "accuracy_mean": "0.9245",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.855",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "22.800397182553308",
+          "peak_allocated_gib_mean": "18.764241027832032"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "64",
+          "alpha": "16",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9352923666974836",
+          "macro_f1_sample_sd": "0.002492813061002237",
+          "accuracy_mean": "0.935",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.86",
+          "cost_valid_seeds": "4",
+          "train_worker_minutes_mean": "22.60614036140834",
+          "peak_allocated_gib_mean": "18.763707041740417"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "64",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9346149925964634",
+          "macro_f1_sample_sd": "0.0036513475129052665",
+          "accuracy_mean": "0.9345",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.8200000000000001",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "23.111626920866748",
+          "peak_allocated_gib_mean": "18.76377716064453"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "64",
+          "alpha": "64",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9317301394453361",
+          "macro_f1_sample_sd": "0.0062490928444475045",
+          "accuracy_mean": "0.9315",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.795",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "22.8158859927938",
+          "peak_allocated_gib_mean": "18.76452178955078"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "64",
+          "alpha": "128",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9385415033867593",
+          "macro_f1_sample_sd": "0.003599627499554398",
+          "accuracy_mean": "0.9385",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.79",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "22.5294060673607",
+          "peak_allocated_gib_mean": "18.76377716064453"
+        }
+      ],
+      "sample_size_cells": [
+        {
+          "model": "mistral7b",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "50",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9088219755634619",
+          "macro_f1_sample_sd": "0.016539126562405613",
+          "accuracy_mean": "0.908",
+          "invalid_rate_mean": "0.001",
+          "minimum_class_recall_mean": "0.785",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "14.360385898983417",
+          "peak_allocated_gib_mean": "14.38247013092041"
+        },
+        {
+          "model": "mistral7b",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "100",
+          "seed_count": "5",
+          "macro_f1_mean": "0.913812053670269",
+          "macro_f1_sample_sd": "0.01197663083022651",
+          "accuracy_mean": "0.914",
+          "invalid_rate_mean": "0.0005",
+          "minimum_class_recall_mean": "0.735",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "15.69670946734647",
+          "peak_allocated_gib_mean": "14.382532024383545"
+        },
+        {
+          "model": "mistral7b",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "200",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9279198968142756",
+          "macro_f1_sample_sd": "0.007519047443461412",
+          "accuracy_mean": "0.928",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.81",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "17.021253255711247",
+          "peak_allocated_gib_mean": "14.391569232940673"
+        },
+        {
+          "model": "mistral7b",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.950179920444462",
+          "macro_f1_sample_sd": "0.006082400069126828",
+          "accuracy_mean": "0.95",
+          "invalid_rate_mean": "0.0005",
+          "minimum_class_recall_mean": "0.85",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "17.529810976230074",
+          "peak_allocated_gib_mean": "14.394763088226318"
+        },
+        {
+          "model": "phi4mini",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "50",
+          "seed_count": "5",
+          "macro_f1_mean": "0.8924487499344023",
+          "macro_f1_sample_sd": "0.017931742004904116",
+          "accuracy_mean": "0.892",
+          "invalid_rate_mean": "0.001",
+          "minimum_class_recall_mean": "0.735",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "10.801002096546194",
+          "peak_allocated_gib_mean": "8.094866466522216"
+        },
+        {
+          "model": "phi4mini",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "100",
+          "seed_count": "5",
+          "macro_f1_mean": "0.8863921687669607",
+          "macro_f1_sample_sd": "0.03345848889865245",
+          "accuracy_mean": "0.8865",
+          "invalid_rate_mean": "0.0005",
+          "minimum_class_recall_mean": "0.715",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "12.466482712896541",
+          "peak_allocated_gib_mean": "8.094921398162843"
+        },
+        {
+          "model": "phi4mini",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "200",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9351936422680895",
+          "macro_f1_sample_sd": "0.006505857668425474",
+          "accuracy_mean": "0.9349999999999999",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.84",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "13.500718579529783",
+          "peak_allocated_gib_mean": "8.112100315093993"
+        },
+        {
+          "model": "phi4mini",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9402498972806618",
+          "macro_f1_sample_sd": "0.007118616433680764",
+          "accuracy_mean": "0.9400000000000001",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.835",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "13.960996107766793",
+          "peak_allocated_gib_mean": "8.134259223937988"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "50",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9151108359922724",
+          "macro_f1_sample_sd": "0.0022669664231085383",
+          "accuracy_mean": "0.9145",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.805",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "17.756658861002265",
+          "peak_allocated_gib_mean": "16.433809566497803"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "100",
+          "seed_count": "5",
+          "macro_f1_mean": "0.8913058706286877",
+          "macro_f1_sample_sd": "0.03188215982569239",
+          "accuracy_mean": "0.8915",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.665",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "19.23284433752609",
+          "peak_allocated_gib_mean": "16.444661617279053"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "200",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9339990888135309",
+          "macro_f1_sample_sd": "0.007964832275257456",
+          "accuracy_mean": "0.9339999999999999",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.84",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "20.773101443179574",
+          "peak_allocated_gib_mean": "16.46030282974243"
+        },
+        {
+          "model": "qwen3_8b",
+          "precision": "none",
+          "rank": "16",
+          "alpha": "32",
+          "train_size": "500",
+          "seed_count": "5",
+          "macro_f1_mean": "0.9340641819777706",
+          "macro_f1_sample_sd": "0.006876362607168226",
+          "accuracy_mean": "0.934",
+          "invalid_rate_mean": "0.0",
+          "minimum_class_recall_mean": "0.8150000000000001",
+          "cost_valid_seeds": "5",
+          "train_worker_minutes_mean": "21.926484257746488",
+          "peak_allocated_gib_mean": "16.472767639160157"
+        }
+      ]
+    }
+  },
+  "lightweight_reference": {
+    "algorithm": "TF-IDF centroid",
+    "test_records": 400,
+    "macro_f1": {
+      "50": 0.7080022722516447,
+      "100": 0.8161020939241908,
+      "200": 0.8723360973628408,
+      "500": 0.8947338559096775
+    },
+    "interpretation": "500 frozen reference rechecked;50/100/200 later same-algorithm descriptive references, not LLM model costs"
+  },
+  "resampling": {
+    "archive_sha256": "9084aa7aeaa3aadb6f179ec8193d8bf94a72d89d58f7d34b1e230025718b815e",
+    "cells": [
+      {
+        "data_selection_seed": 20261203,
+        "train_size": 50,
+        "optimization_seeds": [
+          20261113,
+          20261117
+        ],
+        "macro_f1": {
+          "mean": 0.8824370948902325,
+          "sample_sd": 0.005661920507934233,
+          "minimum": 0.8784335125045329,
+          "maximum": 0.8864406772759319,
+          "n": 2
+        },
+        "accuracy": {
+          "mean": 0.88125,
+          "sample_sd": 0.00530330085889915,
+          "minimum": 0.8775,
+          "maximum": 0.885,
+          "n": 2
+        },
+        "minimum_class_recall": {
+          "mean": 0.7375,
+          "sample_sd": 0.017677669529663705,
+          "minimum": 0.725,
+          "maximum": 0.75,
+          "n": 2
+        },
+        "invalid_rate": {
+          "mean": 0.0,
+          "sample_sd": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "n": 2
+        },
+        "worker_seconds": {
+          "mean": 1034.4753925686236,
+          "sample_sd": 34.36072258658599,
+          "minimum": 1010.1786926211789,
+          "maximum": 1058.7720925160684,
+          "n": 2
+        },
+        "peak_allocated_bytes": {
+          "mean": 17645641216,
+          "sample_sd": 0.0,
+          "minimum": 17645641216,
+          "maximum": 17645641216,
+          "n": 2
+        }
+      },
+      {
+        "data_selection_seed": 20261203,
+        "train_size": 100,
+        "optimization_seeds": [
+          20261113,
+          20261117
+        ],
+        "macro_f1": {
+          "mean": 0.9101720386462209,
+          "sample_sd": 0.007898448798200175,
+          "minimum": 0.9045869919401588,
+          "maximum": 0.915757085352283,
+          "n": 2
+        },
+        "accuracy": {
+          "mean": 0.91,
+          "sample_sd": 0.007071067811865481,
+          "minimum": 0.905,
+          "maximum": 0.915,
+          "n": 2
+        },
+        "minimum_class_recall": {
+          "mean": 0.775,
+          "sample_sd": 0.03535533905932741,
+          "minimum": 0.75,
+          "maximum": 0.8,
+          "n": 2
+        },
+        "invalid_rate": {
+          "mean": 0.0,
+          "sample_sd": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "n": 2
+        },
+        "worker_seconds": {
+          "mean": 1127.3279406819493,
+          "sample_sd": 61.5598473287951,
+          "minimum": 1083.7985551869497,
+          "maximum": 1170.8573261769488,
+          "n": 2
+        },
+        "peak_allocated_bytes": {
+          "mean": 17645641216,
+          "sample_sd": 0.0,
+          "minimum": 17645641216,
+          "maximum": 17645641216,
+          "n": 2
+        }
+      },
+      {
+        "data_selection_seed": 20261207,
+        "train_size": 50,
+        "optimization_seeds": [
+          20261113,
+          20261117
+        ],
+        "macro_f1": {
+          "mean": 0.8455515696178375,
+          "sample_sd": 0.015307477792538743,
+          "minimum": 0.8347275482678709,
+          "maximum": 0.8563755909678041,
+          "n": 2
+        },
+        "accuracy": {
+          "mean": 0.84375,
+          "sample_sd": 0.015909902576697294,
+          "minimum": 0.8325,
+          "maximum": 0.855,
+          "n": 2
+        },
+        "minimum_class_recall": {
+          "mean": 0.6125,
+          "sample_sd": 0.017677669529663705,
+          "minimum": 0.6,
+          "maximum": 0.625,
+          "n": 2
+        },
+        "invalid_rate": {
+          "mean": 0.0,
+          "sample_sd": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "n": 2
+        },
+        "worker_seconds": {
+          "mean": 1075.94125585258,
+          "sample_sd": 27.564376187840658,
+          "minimum": 1056.450298530981,
+          "maximum": 1095.4322131741792,
+          "n": 2
+        },
+        "peak_allocated_bytes": {
+          "mean": 17674115584,
+          "sample_sd": 0.0,
+          "minimum": 17674115584,
+          "maximum": 17674115584,
+          "n": 2
+        }
+      },
+      {
+        "data_selection_seed": 20261207,
+        "train_size": 100,
+        "optimization_seeds": [
+          20261113,
+          20261117
+        ],
+        "macro_f1": {
+          "mean": 0.8688869060418604,
+          "sample_sd": 0.014794270375543215,
+          "minimum": 0.8584257771366065,
+          "maximum": 0.8793480349471142,
+          "n": 2
+        },
+        "accuracy": {
+          "mean": 0.86875,
+          "sample_sd": 0.015909902576697294,
+          "minimum": 0.8575,
+          "maximum": 0.88,
+          "n": 2
+        },
+        "minimum_class_recall": {
+          "mean": 0.7124999999999999,
+          "sample_sd": 0.017677669529663705,
+          "minimum": 0.7,
+          "maximum": 0.725,
+          "n": 2
+        },
+        "invalid_rate": {
+          "mean": 0.0,
+          "sample_sd": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "n": 2
+        },
+        "worker_seconds": {
+          "mean": 1144.0845649177209,
+          "sample_sd": 6.896696242942725,
+          "minimum": 1139.2078642365523,
+          "maximum": 1148.9612655988894,
+          "n": 2
+        },
+        "peak_allocated_bytes": {
+          "mean": 17674115584,
+          "sample_sd": 0.0,
+          "minimum": 17674115584,
+          "maximum": 17674115584,
+          "n": 2
+        }
+      },
+      {
+        "data_selection_seed": 20261211,
+        "train_size": 50,
+        "optimization_seeds": [
+          20261113,
+          20261117
+        ],
+        "macro_f1": {
+          "mean": 0.9049884526324488,
+          "sample_sd": 0.014099068762516015,
+          "minimum": 0.8950189055020583,
+          "maximum": 0.9149579997628393,
+          "n": 2
+        },
+        "accuracy": {
+          "mean": 0.905,
+          "sample_sd": 0.014142135623730963,
+          "minimum": 0.895,
+          "maximum": 0.915,
+          "n": 2
+        },
+        "minimum_class_recall": {
+          "mean": 0.7875000000000001,
+          "sample_sd": 0.017677669529663705,
+          "minimum": 0.775,
+          "maximum": 0.8,
+          "n": 2
+        },
+        "invalid_rate": {
+          "mean": 0.0,
+          "sample_sd": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "n": 2
+        },
+        "worker_seconds": {
+          "mean": 1018.3422737594228,
+          "sample_sd": 16.537403015704502,
+          "minimum": 1006.6485639438033,
+          "maximum": 1030.0359835750423,
+          "n": 2
+        },
+        "peak_allocated_bytes": {
+          "mean": 17657320960,
+          "sample_sd": 0.0,
+          "minimum": 17657320960,
+          "maximum": 17657320960,
+          "n": 2
+        }
+      },
+      {
+        "data_selection_seed": 20261211,
+        "train_size": 100,
+        "optimization_seeds": [
+          20261113,
+          20261117
+        ],
+        "macro_f1": {
+          "mean": 0.9136456286707099,
+          "sample_sd": 0.023123312974406875,
+          "minimum": 0.8972949772630079,
+          "maximum": 0.9299962800784118,
+          "n": 2
+        },
+        "accuracy": {
+          "mean": 0.9137500000000001,
+          "sample_sd": 0.022980970388562855,
+          "minimum": 0.8975,
+          "maximum": 0.93,
+          "n": 2
+        },
+        "minimum_class_recall": {
+          "mean": 0.7375,
+          "sample_sd": 0.08838834764831845,
+          "minimum": 0.675,
+          "maximum": 0.8,
+          "n": 2
+        },
+        "invalid_rate": {
+          "mean": 0.0,
+          "sample_sd": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "n": 2
+        },
+        "worker_seconds": {
+          "mean": 1121.2396214741748,
+          "sample_sd": 25.123054614446623,
+          "minimum": 1103.4749391921796,
+          "maximum": 1139.00430375617,
+          "n": 2
+        },
+        "peak_allocated_bytes": {
+          "mean": 17674115584,
+          "sample_sd": 0.0,
+          "minimum": 17674115584,
+          "maximum": 17674115584,
+          "n": 2
+        }
+      }
+    ],
+    "across_draws": [
+      {
+        "train_size": 50,
+        "data_draws": 3,
+        "optimization_seeds_each": 2,
+        "macro_f1_draw_means": {
+          "mean": 0.8776590390468396,
+          "sample_sd": 0.030005135041440516,
+          "minimum": 0.8455515696178375,
+          "maximum": 0.9049884526324488,
+          "n": 3
+        }
+      },
+      {
+        "train_size": 100,
+        "data_draws": 3,
+        "optimization_seeds_each": 2,
+        "macro_f1_draw_means": {
+          "mean": 0.8975681911195971,
+          "sample_sd": 0.024899368309203296,
+          "minimum": 0.8688869060418604,
+          "maximum": 0.9136456286707099,
+          "n": 3
+        }
+      }
+    ],
+    "evidence_limit": "Cloud exporter reaudited retained original state/predictions; downloaded package omits raw predictions, checkpoint state and session attempt files. Local checks cover included curves/summaries/receipts/retention hashes, exact reconstructed data bytes and confusion metrics; no local raw-prediction or binary reaudit."
+  },
+  "followup_statistics": {
+    "archive_sha256": "a300e6a250fc419e213625a2e89a1059e826e2da0cc7c78aa6413533528bae81",
+    "results": [
+      {
+        "model": "qwen3_8b",
+        "comparison": "nf4_minus_bf16",
+        "mean_difference_pp": -0.30518569455602274,
+        "optimization_seed_difference_sample_sd_pp": 0.8000130147301774,
+        "seed_differences_pp": [
+          -0.7862684228815864,
+          -1.26221921769899,
+          0.1907464870304909,
+          -0.4353113404657938,
+          0.7671240212357655
+        ],
+        "conditional_test_percentile95_pp": [
+          -0.8663238111933745,
+          0.19231562950693604
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "qwen3_8b",
+        "comparison": "int8_minus_bf16",
+        "mean_difference_pp": -0.2377382363257774,
+        "optimization_seed_difference_sample_sd_pp": 0.9730067799220014,
+        "seed_differences_pp": [
+          -1.0077959607486475,
+          -1.2305910414960208,
+          -0.5009190141027742,
+          0.5674179410415592,
+          0.9831968936769964
+        ],
+        "conditional_test_percentile95_pp": [
+          -0.8416430579260615,
+          0.3228808179546438
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "qwen3_8b",
+        "comparison": "bf16_minus_original_fewshot",
+        "mean_difference_pp": 1.1922607396044937,
+        "optimization_seed_difference_sample_sd_pp": 0.6876362607168237,
+        "seed_differences_pp": [
+          2.06974888907997,
+          1.7995157899109104,
+          0.5919868527217709,
+          0.7259570406473514,
+          0.7740951256624662
+        ],
+        "conditional_test_percentile95_pp": [
+          -0.6709412761796798,
+          3.0935347105575675
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "qwen3_8b",
+        "comparison": "n50_minus_n500",
+        "mean_difference_pp": -1.8953345985498093,
+        "optimization_seed_difference_sample_sd_pp": 0.8081142965316608,
+        "seed_differences_pp": [
+          -2.99557847997729,
+          -2.423059789058013,
+          -0.9644373790391403,
+          -1.6293824864463624,
+          -1.464214858228241
+        ],
+        "conditional_test_percentile95_pp": [
+          -3.548528719607454,
+          -0.3014922516445709
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "qwen3_8b",
+        "comparison": "n100_minus_n500",
+        "mean_difference_pp": -4.275831134908287,
+        "optimization_seed_difference_sample_sd_pp": 2.9668710695653746,
+        "seed_differences_pp": [
+          -4.719272235294058,
+          -1.763417297633707,
+          -1.798778434163495,
+          -9.021844940702495,
+          -4.075842766747684
+        ],
+        "conditional_test_percentile95_pp": [
+          -6.019678424463324,
+          -2.75770075137644
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "qwen3_8b",
+        "comparison": "n200_minus_n500",
+        "mean_difference_pp": -0.006509316423959355,
+        "optimization_seed_difference_sample_sd_pp": 1.162943737127289,
+        "seed_differences_pp": [
+          -1.5903525166800159,
+          -0.2550444504326066,
+          0.4680890942546756,
+          -0.24750976527637691,
+          1.592271056014527
+        ],
+        "conditional_test_percentile95_pp": [
+          -0.8982688568191515,
+          0.9181589377482261
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "qwen3_8b",
+        "comparison": "bf16_minus_fewshot_set1",
+        "mean_difference_pp": 3.701158793521946,
+        "optimization_seed_difference_sample_sd_pp": 0.6876362607168235,
+        "seed_differences_pp": [
+          4.5786469429974215,
+          4.308413843828363,
+          3.100884906639223,
+          3.2348550945648036,
+          3.2829931795799183
+        ],
+        "conditional_test_percentile95_pp": [
+          1.7296344981661282,
+          5.857282922492057
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "qwen3_8b",
+        "comparison": "bf16_minus_fewshot_set2",
+        "mean_difference_pp": 2.1766602572359117,
+        "optimization_seed_difference_sample_sd_pp": 0.6876362607168237,
+        "seed_differences_pp": [
+          3.0541484067113878,
+          2.7839153075423284,
+          1.5763863703531888,
+          1.7103565582787694,
+          1.7584946432938842
+        ],
+        "conditional_test_percentile95_pp": [
+          0.441571821685438,
+          3.9469338862880683
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "mistral7b",
+        "comparison": "nf4_minus_bf16",
+        "mean_difference_pp": 0.018921663117557053,
+        "optimization_seed_difference_sample_sd_pp": 0.8726179915893411,
+        "seed_differences_pp": [
+          -0.8630405103401295,
+          4.8317962020316685e-05,
+          0.20381748598650162,
+          -0.6173830660584412,
+          1.371166088037834
+        ],
+        "conditional_test_percentile95_pp": [
+          -0.7631333989658875,
+          0.7666977790468258
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "mistral7b",
+        "comparison": "int8_minus_bf16",
+        "mean_difference_pp": -0.6781768358101826,
+        "optimization_seed_difference_sample_sd_pp": 1.7164769353172098,
+        "seed_differences_pp": [
+          -0.24484664118930022,
+          -3.1957622171287614,
+          0.4850908018394273,
+          -1.5371262087068516,
+          1.1017600861345733
+        ],
+        "conditional_test_percentile95_pp": [
+          -1.5374773251913976,
+          0.16546943604792033
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "mistral7b",
+        "comparison": "bf16_minus_original_fewshot",
+        "mean_difference_pp": 4.63376967318298,
+        "optimization_seed_difference_sample_sd_pp": 0.6082400069126767,
+        "seed_differences_pp": [
+          5.347822606654596,
+          4.075037343354326,
+          4.640126433702019,
+          5.120672139159732,
+          3.9851898430442234
+        ],
+        "conditional_test_percentile95_pp": [
+          2.273971164105963,
+          7.045882399460046
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "mistral7b",
+        "comparison": "n50_minus_n500",
+        "mean_difference_pp": -4.135794488100013,
+        "optimization_seed_difference_sample_sd_pp": 1.9944033901007097,
+        "seed_differences_pp": [
+          -7.288059987903672,
+          -4.392556050631358,
+          -3.7507325853465834,
+          -3.3943376821809257,
+          -1.8532861344375262
+        ],
+        "conditional_test_percentile95_pp": [
+          -6.073620475187009,
+          -2.2355632095764704
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "mistral7b",
+        "comparison": "n100_minus_n500",
+        "mean_difference_pp": -3.6367866774193063,
+        "optimization_seed_difference_sample_sd_pp": 0.9120955351260204,
+        "seed_differences_pp": [
+          -3.4461696727499658,
+          -2.5381298990100998,
+          -4.4686628136543565,
+          -3.063093049522081,
+          -4.667877952160026
+        ],
+        "conditional_test_percentile95_pp": [
+          -5.50415007809785,
+          -1.9749578776630086
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "mistral7b",
+        "comparison": "n200_minus_n500",
+        "mean_difference_pp": -2.2260023630186394,
+        "optimization_seed_difference_sample_sd_pp": 0.434119993482717,
+        "seed_differences_pp": [
+          -1.976797128856178,
+          -2.6801479512687743,
+          -2.5723704446686035,
+          -2.2771109545858814,
+          -1.623585335713762
+        ],
+        "conditional_test_percentile95_pp": [
+          -3.55622658779496,
+          -1.0124124113256607
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "mistral7b",
+        "comparison": "bf16_minus_fewshot_set1",
+        "mean_difference_pp": 5.6434583812741845,
+        "optimization_seed_difference_sample_sd_pp": 0.6082400069126765,
+        "seed_differences_pp": [
+          6.357511314745801,
+          5.084726051445532,
+          5.6498151417932245,
+          6.130360847250937,
+          4.994878551135429
+        ],
+        "conditional_test_percentile95_pp": [
+          3.263415839226453,
+          8.41688115944467
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "mistral7b",
+        "comparison": "bf16_minus_fewshot_set2",
+        "mean_difference_pp": 6.648574574294369,
+        "optimization_seed_difference_sample_sd_pp": 0.6082400069126765,
+        "seed_differences_pp": [
+          7.362627507765984,
+          6.089842244465715,
+          6.654931334813408,
+          7.135477040271121,
+          5.999994744155613
+        ],
+        "conditional_test_percentile95_pp": [
+          4.001452042388082,
+          9.430896021849444
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "phi4mini",
+        "comparison": "nf4_minus_bf16",
+        "mean_difference_pp": -0.14362177680119936,
+        "optimization_seed_difference_sample_sd_pp": 1.0128623363797336,
+        "seed_differences_pp": [
+          -0.7355000124429911,
+          0.016541426853233787,
+          1.2058774397504357,
+          0.25925069041174975,
+          -1.464278428578425
+        ],
+        "conditional_test_percentile95_pp": [
+          -0.9618937746404399,
+          0.6556150985314144
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "phi4mini",
+        "comparison": "int8_minus_bf16",
+        "mean_difference_pp": -0.25111248192781543,
+        "optimization_seed_difference_sample_sd_pp": 0.477885928054906,
+        "seed_differences_pp": [
+          -0.21112173655098987,
+          -0.22697293063663748,
+          -0.5553660764931356,
+          0.4974068085436434,
+          -0.7595084745019576
+        ],
+        "conditional_test_percentile95_pp": [
+          -0.7199650034747831,
+          0.17606604605035073
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "phi4mini",
+        "comparison": "bf16_minus_original_fewshot",
+        "mean_difference_pp": 5.027346733946787,
+        "optimization_seed_difference_sample_sd_pp": 0.7118616433680708,
+        "seed_differences_pp": [
+          5.245594919242658,
+          5.529790383856648,
+          4.081065371714643,
+          4.505313815480405,
+          5.774969179439582
+        ],
+        "conditional_test_percentile95_pp": [
+          2.832397217276307,
+          7.372949158544703
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "phi4mini",
+        "comparison": "n50_minus_n500",
+        "mean_difference_pp": -4.780114734625944,
+        "optimization_seed_difference_sample_sd_pp": 2.330193631939437,
+        "seed_differences_pp": [
+          -3.714646465053706,
+          -5.298219092041823,
+          -2.8240020357101714,
+          -3.4477206684815576,
+          -8.615985411842464
+        ],
+        "conditional_test_percentile95_pp": [
+          -6.591342322502941,
+          -3.0043130442008787
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "phi4mini",
+        "comparison": "n100_minus_n500",
+        "mean_difference_pp": -5.385772851370099,
+        "optimization_seed_difference_sample_sd_pp": 3.164757488864248,
+        "seed_differences_pp": [
+          -7.128963140287747,
+          -3.276056444083919,
+          -2.4271730624565557,
+          -10.072538203176773,
+          -4.024133406845499
+        ],
+        "conditional_test_percentile95_pp": [
+          -7.175049525058731,
+          -3.7405736164411967
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "phi4mini",
+        "comparison": "n200_minus_n500",
+        "mean_difference_pp": -0.5056255012572253,
+        "optimization_seed_difference_sample_sd_pp": 0.7329373997051879,
+        "seed_differences_pp": [
+          -0.4814743600167204,
+          -1.740045978845206,
+          0.19868804877674062,
+          -0.23925864209962677,
+          -0.26603657410131376
+        ],
+        "conditional_test_percentile95_pp": [
+          -1.2982832017758303,
+          0.24806693937260896
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "phi4mini",
+        "comparison": "bf16_minus_fewshot_set1",
+        "mean_difference_pp": 5.844390840329445,
+        "optimization_seed_difference_sample_sd_pp": 0.7118616433680708,
+        "seed_differences_pp": [
+          6.062639025625316,
+          6.346834490239306,
+          4.898109478097301,
+          5.3223579218630634,
+          6.59201328582224
+        ],
+        "conditional_test_percentile95_pp": [
+          3.234960375339323,
+          8.82832179782499
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      },
+      {
+        "model": "phi4mini",
+        "comparison": "bf16_minus_fewshot_set2",
+        "mean_difference_pp": 7.48121162153313,
+        "optimization_seed_difference_sample_sd_pp": 0.7118616433680708,
+        "seed_differences_pp": [
+          7.699459806829001,
+          7.983655271442991,
+          6.534930259300986,
+          6.9591787030667485,
+          8.228834067025925
+        ],
+        "conditional_test_percentile95_pp": [
+          4.643534977396104,
+          10.402500938045833
+        ],
+        "resamples": 2000,
+        "test_records": 400,
+        "interpretation": "Exploratory class-stratified paired test CI, five trained seeds held fixed and shared test sampling across all seeds; no seed resampling, no equivalence or multiplicity-adjusted significance claim"
+      }
+    ],
+    "fewshot_summary": [
+      {
+        "model": "qwen3_8b",
+        "fewshot_sets_quality": [
+          {
+            "samples": 400,
+            "labels": [
+              "activate_my_card",
+              "card_arrival",
+              "card_delivery_estimate",
+              "card_not_working",
+              "card_payment_not_recognised",
+              "lost_or_stolen_card",
+              "pin_blocked",
+              "change_pin",
+              "pending_card_payment",
+              "declined_card_payment"
+            ],
+            "accuracy": 0.9225,
+            "macro_f1": 0.9221415745817255,
+            "per_class": {
+              "activate_my_card": {
+                "support": 40,
+                "precision": 1.0,
+                "recall": 0.925,
+                "f1": 0.961038961038961
+              },
+              "card_arrival": {
+                "support": 40,
+                "precision": 0.8571428571428571,
+                "recall": 0.75,
+                "f1": 0.8
+              },
+              "card_delivery_estimate": {
+                "support": 40,
+                "precision": 0.7916666666666666,
+                "recall": 0.95,
+                "f1": 0.8636363636363636
+              },
+              "card_not_working": {
+                "support": 40,
+                "precision": 0.9487179487179487,
+                "recall": 0.925,
+                "f1": 0.9367088607594937
+              },
+              "card_payment_not_recognised": {
+                "support": 40,
+                "precision": 0.9512195121951219,
+                "recall": 0.975,
+                "f1": 0.9629629629629629
+              },
+              "lost_or_stolen_card": {
+                "support": 40,
+                "precision": 0.926829268292683,
+                "recall": 0.95,
+                "f1": 0.9382716049382716
+              },
+              "pin_blocked": {
+                "support": 40,
+                "precision": 0.9714285714285714,
+                "recall": 0.85,
+                "f1": 0.9066666666666666
+              },
+              "change_pin": {
+                "support": 40,
+                "precision": 0.9090909090909091,
+                "recall": 1.0,
+                "f1": 0.9523809523809523
+              },
+              "pending_card_payment": {
+                "support": 40,
+                "precision": 1.0,
+                "recall": 0.9,
+                "f1": 0.9473684210526315
+              },
+              "declined_card_payment": {
+                "support": 40,
+                "precision": 0.9090909090909091,
+                "recall": 1.0,
+                "f1": 0.9523809523809523
+              }
+            },
+            "invalid_outputs": 0,
+            "invalid_rate": 0.0,
+            "confusion": {
+              "activate_my_card": {
+                "activate_my_card": 37,
+                "card_arrival": 1,
+                "card_delivery_estimate": 0,
+                "card_not_working": 1,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_arrival": {
+                "activate_my_card": 0,
+                "card_arrival": 30,
+                "card_delivery_estimate": 10,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_delivery_estimate": {
+                "activate_my_card": 0,
+                "card_arrival": 2,
+                "card_delivery_estimate": 38,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_not_working": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 37,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 1,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 2,
+                "invalid": 0
+              },
+              "card_payment_not_recognised": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 39,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "lost_or_stolen_card": {
+                "activate_my_card": 0,
+                "card_arrival": 2,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 38,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "pin_blocked": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 1,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 34,
+                "change_pin": 4,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "change_pin": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 40,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "pending_card_payment": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 2,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 36,
+                "declined_card_payment": 2,
+                "invalid": 0
+              },
+              "declined_card_payment": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 40,
+                "invalid": 0
+              }
+            },
+            "top_confusions": [
+              {
+                "reference": "card_arrival",
+                "predicted": "card_delivery_estimate",
+                "count": 10
+              },
+              {
+                "reference": "pin_blocked",
+                "predicted": "change_pin",
+                "count": 4
+              },
+              {
+                "reference": "card_delivery_estimate",
+                "predicted": "card_arrival",
+                "count": 2
+              },
+              {
+                "reference": "card_not_working",
+                "predicted": "declined_card_payment",
+                "count": 2
+              },
+              {
+                "reference": "lost_or_stolen_card",
+                "predicted": "card_arrival",
+                "count": 2
+              },
+              {
+                "reference": "pending_card_payment",
+                "predicted": "card_payment_not_recognised",
+                "count": 2
+              },
+              {
+                "reference": "pending_card_payment",
+                "predicted": "declined_card_payment",
+                "count": 2
+              },
+              {
+                "reference": "activate_my_card",
+                "predicted": "card_arrival",
+                "count": 1
+              },
+              {
+                "reference": "activate_my_card",
+                "predicted": "card_not_working",
+                "count": 1
+              },
+              {
+                "reference": "activate_my_card",
+                "predicted": "lost_or_stolen_card",
+                "count": 1
+              }
+            ],
+            "minimum_class_recall": 0.75,
+            "scope": "Closed-set ten-intent card-service subset; not full BANKING77, out-of-scope detection or personal writing style"
+          },
+          {
+            "samples": 400,
+            "labels": [
+              "activate_my_card",
+              "card_arrival",
+              "card_delivery_estimate",
+              "card_not_working",
+              "card_payment_not_recognised",
+              "lost_or_stolen_card",
+              "pin_blocked",
+              "change_pin",
+              "pending_card_payment",
+              "declined_card_payment"
+            ],
+            "accuracy": 0.8975,
+            "macro_f1": 0.897052594042551,
+            "per_class": {
+              "activate_my_card": {
+                "support": 40,
+                "precision": 1.0,
+                "recall": 0.925,
+                "f1": 0.961038961038961
+              },
+              "card_arrival": {
+                "support": 40,
+                "precision": 0.9117647058823529,
+                "recall": 0.775,
+                "f1": 0.8378378378378378
+              },
+              "card_delivery_estimate": {
+                "support": 40,
+                "precision": 0.7916666666666666,
+                "recall": 0.95,
+                "f1": 0.8636363636363636
+              },
+              "card_not_working": {
+                "support": 40,
+                "precision": 0.8636363636363636,
+                "recall": 0.95,
+                "f1": 0.9047619047619048
+              },
+              "card_payment_not_recognised": {
+                "support": 40,
+                "precision": 0.7708333333333334,
+                "recall": 0.925,
+                "f1": 0.8409090909090909
+              },
+              "lost_or_stolen_card": {
+                "support": 40,
+                "precision": 0.8888888888888888,
+                "recall": 1.0,
+                "f1": 0.9411764705882353
+              },
+              "pin_blocked": {
+                "support": 40,
+                "precision": 0.9714285714285714,
+                "recall": 0.85,
+                "f1": 0.9066666666666666
+              },
+              "change_pin": {
+                "support": 40,
+                "precision": 0.9523809523809523,
+                "recall": 1.0,
+                "f1": 0.975609756097561
+              },
+              "pending_card_payment": {
+                "support": 40,
+                "precision": 1.0,
+                "recall": 0.875,
+                "f1": 0.9333333333333333
+              },
+              "declined_card_payment": {
+                "support": 40,
+                "precision": 0.90625,
+                "recall": 0.725,
+                "f1": 0.8055555555555556
+              }
+            },
+            "invalid_outputs": 0,
+            "invalid_rate": 0.0,
+            "confusion": {
+              "activate_my_card": {
+                "activate_my_card": 37,
+                "card_arrival": 1,
+                "card_delivery_estimate": 0,
+                "card_not_working": 1,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_arrival": {
+                "activate_my_card": 0,
+                "card_arrival": 31,
+                "card_delivery_estimate": 9,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_delivery_estimate": {
+                "activate_my_card": 0,
+                "card_arrival": 2,
+                "card_delivery_estimate": 38,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_not_working": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 38,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 1,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 1,
+                "invalid": 0
+              },
+              "card_payment_not_recognised": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 37,
+                "lost_or_stolen_card": 3,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "lost_or_stolen_card": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 40,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "pin_blocked": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 3,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 34,
+                "change_pin": 2,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "change_pin": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 40,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "pending_card_payment": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 1,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 2,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 35,
+                "declined_card_payment": 2,
+                "invalid": 0
+              },
+              "declined_card_payment": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 2,
+                "card_payment_not_recognised": 9,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 29,
+                "invalid": 0
+              }
+            },
+            "top_confusions": [
+              {
+                "reference": "card_arrival",
+                "predicted": "card_delivery_estimate",
+                "count": 9
+              },
+              {
+                "reference": "declined_card_payment",
+                "predicted": "card_payment_not_recognised",
+                "count": 9
+              },
+              {
+                "reference": "card_payment_not_recognised",
+                "predicted": "lost_or_stolen_card",
+                "count": 3
+              },
+              {
+                "reference": "pin_blocked",
+                "predicted": "card_not_working",
+                "count": 3
+              },
+              {
+                "reference": "card_delivery_estimate",
+                "predicted": "card_arrival",
+                "count": 2
+              },
+              {
+                "reference": "declined_card_payment",
+                "predicted": "card_not_working",
+                "count": 2
+              },
+              {
+                "reference": "pending_card_payment",
+                "predicted": "card_payment_not_recognised",
+                "count": 2
+              },
+              {
+                "reference": "pending_card_payment",
+                "predicted": "declined_card_payment",
+                "count": 2
+              },
+              {
+                "reference": "pin_blocked",
+                "predicted": "change_pin",
+                "count": 2
+              },
+              {
+                "reference": "activate_my_card",
+                "predicted": "card_arrival",
+                "count": 1
+              }
+            ],
+            "minimum_class_recall": 0.725,
+            "scope": "Closed-set ten-intent card-service subset; not full BANKING77, out-of-scope detection or personal writing style"
+          },
+          {
+            "samples": 400,
+            "labels": [
+              "activate_my_card",
+              "card_arrival",
+              "card_delivery_estimate",
+              "card_not_working",
+              "card_payment_not_recognised",
+              "lost_or_stolen_card",
+              "pin_blocked",
+              "change_pin",
+              "pending_card_payment",
+              "declined_card_payment"
+            ],
+            "accuracy": 0.9125,
+            "macro_f1": 0.9122975794054113,
+            "per_class": {
+              "activate_my_card": {
+                "support": 40,
+                "precision": 1.0,
+                "recall": 0.925,
+                "f1": 0.961038961038961
+              },
+              "card_arrival": {
+                "support": 40,
+                "precision": 0.8648648648648649,
+                "recall": 0.8,
+                "f1": 0.8311688311688312
+              },
+              "card_delivery_estimate": {
+                "support": 40,
+                "precision": 0.8260869565217391,
+                "recall": 0.95,
+                "f1": 0.8837209302325582
+              },
+              "card_not_working": {
+                "support": 40,
+                "precision": 0.8837209302325582,
+                "recall": 0.95,
+                "f1": 0.9156626506024096
+              },
+              "card_payment_not_recognised": {
+                "support": 40,
+                "precision": 0.8478260869565217,
+                "recall": 0.975,
+                "f1": 0.9069767441860465
+              },
+              "lost_or_stolen_card": {
+                "support": 40,
+                "precision": 0.926829268292683,
+                "recall": 0.95,
+                "f1": 0.9382716049382716
+              },
+              "pin_blocked": {
+                "support": 40,
+                "precision": 0.9722222222222222,
+                "recall": 0.875,
+                "f1": 0.9210526315789473
+              },
+              "change_pin": {
+                "support": 40,
+                "precision": 0.9523809523809523,
+                "recall": 1.0,
+                "f1": 0.975609756097561
+              },
+              "pending_card_payment": {
+                "support": 40,
+                "precision": 1.0,
+                "recall": 0.9,
+                "f1": 0.9473684210526315
+              },
+              "declined_card_payment": {
+                "support": 40,
+                "precision": 0.8888888888888888,
+                "recall": 0.8,
+                "f1": 0.8421052631578947
+              }
+            },
+            "invalid_outputs": 0,
+            "invalid_rate": 0.0,
+            "confusion": {
+              "activate_my_card": {
+                "activate_my_card": 37,
+                "card_arrival": 1,
+                "card_delivery_estimate": 0,
+                "card_not_working": 1,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_arrival": {
+                "activate_my_card": 0,
+                "card_arrival": 32,
+                "card_delivery_estimate": 8,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_delivery_estimate": {
+                "activate_my_card": 0,
+                "card_arrival": 2,
+                "card_delivery_estimate": 38,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_not_working": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 38,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 1,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 1,
+                "invalid": 0
+              },
+              "card_payment_not_recognised": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 39,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "lost_or_stolen_card": {
+                "activate_my_card": 0,
+                "card_arrival": 2,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 38,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "pin_blocked": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 2,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 35,
+                "change_pin": 2,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "change_pin": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 40,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "pending_card_payment": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 1,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 36,
+                "declined_card_payment": 3,
+                "invalid": 0
+              },
+              "declined_card_payment": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 2,
+                "card_payment_not_recognised": 6,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 32,
+                "invalid": 0
+              }
+            },
+            "top_confusions": [
+              {
+                "reference": "card_arrival",
+                "predicted": "card_delivery_estimate",
+                "count": 8
+              },
+              {
+                "reference": "declined_card_payment",
+                "predicted": "card_payment_not_recognised",
+                "count": 6
+              },
+              {
+                "reference": "pending_card_payment",
+                "predicted": "declined_card_payment",
+                "count": 3
+              },
+              {
+                "reference": "card_delivery_estimate",
+                "predicted": "card_arrival",
+                "count": 2
+              },
+              {
+                "reference": "declined_card_payment",
+                "predicted": "card_not_working",
+                "count": 2
+              },
+              {
+                "reference": "lost_or_stolen_card",
+                "predicted": "card_arrival",
+                "count": 2
+              },
+              {
+                "reference": "pin_blocked",
+                "predicted": "card_not_working",
+                "count": 2
+              },
+              {
+                "reference": "pin_blocked",
+                "predicted": "change_pin",
+                "count": 2
+              },
+              {
+                "reference": "activate_my_card",
+                "predicted": "card_arrival",
+                "count": 1
+              },
+              {
+                "reference": "activate_my_card",
+                "predicted": "card_not_working",
+                "count": 1
+              }
+            ],
+            "minimum_class_recall": 0.8,
+            "scope": "Closed-set ten-intent card-service subset; not full BANKING77, out-of-scope detection or personal writing style"
+          }
+        ]
+      },
+      {
+        "model": "mistral7b",
+        "fewshot_sets_quality": [
+          {
+            "samples": 400,
+            "labels": [
+              "activate_my_card",
+              "card_arrival",
+              "card_delivery_estimate",
+              "card_not_working",
+              "card_payment_not_recognised",
+              "lost_or_stolen_card",
+              "pin_blocked",
+              "change_pin",
+              "pending_card_payment",
+              "declined_card_payment"
+            ],
+            "accuracy": 0.9,
+            "macro_f1": 0.9038422237126325,
+            "per_class": {
+              "activate_my_card": {
+                "support": 40,
+                "precision": 1.0,
+                "recall": 0.925,
+                "f1": 0.961038961038961
+              },
+              "card_arrival": {
+                "support": 40,
+                "precision": 0.8461538461538461,
+                "recall": 0.825,
+                "f1": 0.8354430379746836
+              },
+              "card_delivery_estimate": {
+                "support": 40,
+                "precision": 0.7954545454545454,
+                "recall": 0.875,
+                "f1": 0.8333333333333334
+              },
+              "card_not_working": {
+                "support": 40,
+                "precision": 0.95,
+                "recall": 0.95,
+                "f1": 0.95
+              },
+              "card_payment_not_recognised": {
+                "support": 40,
+                "precision": 0.9,
+                "recall": 0.9,
+                "f1": 0.9
+              },
+              "lost_or_stolen_card": {
+                "support": 40,
+                "precision": 0.8444444444444444,
+                "recall": 0.95,
+                "f1": 0.8941176470588236
+              },
+              "pin_blocked": {
+                "support": 40,
+                "precision": 0.9696969696969697,
+                "recall": 0.8,
+                "f1": 0.8767123287671232
+              },
+              "change_pin": {
+                "support": 40,
+                "precision": 0.8666666666666667,
+                "recall": 0.975,
+                "f1": 0.9176470588235294
+              },
+              "pending_card_payment": {
+                "support": 40,
+                "precision": 1.0,
+                "recall": 0.925,
+                "f1": 0.961038961038961
+              },
+              "declined_card_payment": {
+                "support": 40,
+                "precision": 0.9459459459459459,
+                "recall": 0.875,
+                "f1": 0.9090909090909091
+              }
+            },
+            "invalid_outputs": 3,
+            "invalid_rate": 0.0075,
+            "confusion": {
+              "activate_my_card": {
+                "activate_my_card": 37,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 1,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 1
+              },
+              "card_arrival": {
+                "activate_my_card": 0,
+                "card_arrival": 33,
+                "card_delivery_estimate": 7,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_delivery_estimate": {
+                "activate_my_card": 0,
+                "card_arrival": 5,
+                "card_delivery_estimate": 35,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_not_working": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 38,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 1,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 1,
+                "invalid": 0
+              },
+              "card_payment_not_recognised": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 36,
+                "lost_or_stolen_card": 4,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "lost_or_stolen_card": {
+                "activate_my_card": 0,
+                "card_arrival": 1,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 38,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 1
+              },
+              "pin_blocked": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 2,
+                "pin_blocked": 32,
+                "change_pin": 6,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "change_pin": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 39,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 1
+              },
+              "pending_card_payment": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 2,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 37,
+                "declined_card_payment": 1,
+                "invalid": 0
+              },
+              "declined_card_payment": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 1,
+                "card_payment_not_recognised": 4,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 35,
+                "invalid": 0
+              }
+            },
+            "top_confusions": [
+              {
+                "reference": "card_arrival",
+                "predicted": "card_delivery_estimate",
+                "count": 7
+              },
+              {
+                "reference": "pin_blocked",
+                "predicted": "change_pin",
+                "count": 6
+              },
+              {
+                "reference": "card_delivery_estimate",
+                "predicted": "card_arrival",
+                "count": 5
+              },
+              {
+                "reference": "card_payment_not_recognised",
+                "predicted": "lost_or_stolen_card",
+                "count": 4
+              },
+              {
+                "reference": "declined_card_payment",
+                "predicted": "card_payment_not_recognised",
+                "count": 4
+              },
+              {
+                "reference": "pending_card_payment",
+                "predicted": "card_delivery_estimate",
+                "count": 2
+              },
+              {
+                "reference": "pin_blocked",
+                "predicted": "lost_or_stolen_card",
+                "count": 2
+              },
+              {
+                "reference": "activate_my_card",
+                "predicted": "card_not_working",
+                "count": 1
+              },
+              {
+                "reference": "activate_my_card",
+                "predicted": "lost_or_stolen_card",
+                "count": 1
+              },
+              {
+                "reference": "card_not_working",
+                "predicted": "declined_card_payment",
+                "count": 1
+              }
+            ],
+            "minimum_class_recall": 0.8,
+            "scope": "Closed-set ten-intent card-service subset; not full BANKING77, out-of-scope detection or personal writing style"
+          },
+          {
+            "samples": 400,
+            "labels": [
+              "activate_my_card",
+              "card_arrival",
+              "card_delivery_estimate",
+              "card_not_working",
+              "card_payment_not_recognised",
+              "lost_or_stolen_card",
+              "pin_blocked",
+              "change_pin",
+              "pending_card_payment",
+              "declined_card_payment"
+            ],
+            "accuracy": 0.885,
+            "macro_f1": 0.8937453366317202,
+            "per_class": {
+              "activate_my_card": {
+                "support": 40,
+                "precision": 1.0,
+                "recall": 0.925,
+                "f1": 0.961038961038961
+              },
+              "card_arrival": {
+                "support": 40,
+                "precision": 0.8918918918918919,
+                "recall": 0.825,
+                "f1": 0.8571428571428571
+              },
+              "card_delivery_estimate": {
+                "support": 40,
+                "precision": 0.8333333333333334,
+                "recall": 0.875,
+                "f1": 0.8536585365853658
+              },
+              "card_not_working": {
+                "support": 40,
+                "precision": 0.9487179487179487,
+                "recall": 0.925,
+                "f1": 0.9367088607594937
+              },
+              "card_payment_not_recognised": {
+                "support": 40,
+                "precision": 0.7755102040816326,
+                "recall": 0.95,
+                "f1": 0.8539325842696629
+              },
+              "lost_or_stolen_card": {
+                "support": 40,
+                "precision": 0.8863636363636364,
+                "recall": 0.975,
+                "f1": 0.9285714285714286
+              },
+              "pin_blocked": {
+                "support": 40,
+                "precision": 0.9705882352941176,
+                "recall": 0.825,
+                "f1": 0.8918918918918919
+              },
+              "change_pin": {
+                "support": 40,
+                "precision": 0.8780487804878049,
+                "recall": 0.9,
+                "f1": 0.8888888888888888
+              },
+              "pending_card_payment": {
+                "support": 40,
+                "precision": 0.9736842105263158,
+                "recall": 0.925,
+                "f1": 0.9487179487179487
+              },
+              "declined_card_payment": {
+                "support": 40,
+                "precision": 0.9354838709677419,
+                "recall": 0.725,
+                "f1": 0.8169014084507042
+              }
+            },
+            "invalid_outputs": 8,
+            "invalid_rate": 0.02,
+            "confusion": {
+              "activate_my_card": {
+                "activate_my_card": 37,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 1,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 1
+              },
+              "card_arrival": {
+                "activate_my_card": 0,
+                "card_arrival": 33,
+                "card_delivery_estimate": 7,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_delivery_estimate": {
+                "activate_my_card": 0,
+                "card_arrival": 4,
+                "card_delivery_estimate": 35,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 1
+              },
+              "card_not_working": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 37,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 1,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 1,
+                "invalid": 0
+              },
+              "card_payment_not_recognised": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 38,
+                "lost_or_stolen_card": 2,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "lost_or_stolen_card": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 39,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 1
+              },
+              "pin_blocked": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 33,
+                "change_pin": 5,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 1
+              },
+              "change_pin": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 36,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 4
+              },
+              "pending_card_payment": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 2,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 37,
+                "declined_card_payment": 1,
+                "invalid": 0
+              },
+              "declined_card_payment": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 1,
+                "card_payment_not_recognised": 9,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 1,
+                "declined_card_payment": 29,
+                "invalid": 0
+              }
+            },
+            "top_confusions": [
+              {
+                "reference": "declined_card_payment",
+                "predicted": "card_payment_not_recognised",
+                "count": 9
+              },
+              {
+                "reference": "card_arrival",
+                "predicted": "card_delivery_estimate",
+                "count": 7
+              },
+              {
+                "reference": "pin_blocked",
+                "predicted": "change_pin",
+                "count": 5
+              },
+              {
+                "reference": "card_delivery_estimate",
+                "predicted": "card_arrival",
+                "count": 4
+              },
+              {
+                "reference": "card_payment_not_recognised",
+                "predicted": "lost_or_stolen_card",
+                "count": 2
+              },
+              {
+                "reference": "pending_card_payment",
+                "predicted": "card_payment_not_recognised",
+                "count": 2
+              },
+              {
+                "reference": "activate_my_card",
+                "predicted": "card_not_working",
+                "count": 1
+              },
+              {
+                "reference": "activate_my_card",
+                "predicted": "lost_or_stolen_card",
+                "count": 1
+              },
+              {
+                "reference": "card_not_working",
+                "predicted": "declined_card_payment",
+                "count": 1
+              },
+              {
+                "reference": "card_not_working",
+                "predicted": "lost_or_stolen_card",
+                "count": 1
+              }
+            ],
+            "minimum_class_recall": 0.725,
+            "scope": "Closed-set ten-intent card-service subset; not full BANKING77, out-of-scope detection or personal writing style"
+          },
+          {
+            "samples": 400,
+            "labels": [
+              "activate_my_card",
+              "card_arrival",
+              "card_delivery_estimate",
+              "card_not_working",
+              "card_payment_not_recognised",
+              "lost_or_stolen_card",
+              "pin_blocked",
+              "change_pin",
+              "pending_card_payment",
+              "declined_card_payment"
+            ],
+            "accuracy": 0.8775,
+            "macro_f1": 0.8836941747015183,
+            "per_class": {
+              "activate_my_card": {
+                "support": 40,
+                "precision": 1.0,
+                "recall": 0.9,
+                "f1": 0.9473684210526315
+              },
+              "card_arrival": {
+                "support": 40,
+                "precision": 0.8292682926829268,
+                "recall": 0.85,
+                "f1": 0.8395061728395061
+              },
+              "card_delivery_estimate": {
+                "support": 40,
+                "precision": 0.8333333333333334,
+                "recall": 0.875,
+                "f1": 0.8536585365853658
+              },
+              "card_not_working": {
+                "support": 40,
+                "precision": 0.9487179487179487,
+                "recall": 0.925,
+                "f1": 0.9367088607594937
+              },
+              "card_payment_not_recognised": {
+                "support": 40,
+                "precision": 0.7804878048780488,
+                "recall": 0.8,
+                "f1": 0.7901234567901234
+              },
+              "lost_or_stolen_card": {
+                "support": 40,
+                "precision": 0.8409090909090909,
+                "recall": 0.925,
+                "f1": 0.8809523809523809
+              },
+              "pin_blocked": {
+                "support": 40,
+                "precision": 0.9705882352941176,
+                "recall": 0.825,
+                "f1": 0.8918918918918919
+              },
+              "change_pin": {
+                "support": 40,
+                "precision": 0.8888888888888888,
+                "recall": 1.0,
+                "f1": 0.9411764705882353
+              },
+              "pending_card_payment": {
+                "support": 40,
+                "precision": 0.95,
+                "recall": 0.95,
+                "f1": 0.95
+              },
+              "declined_card_payment": {
+                "support": 40,
+                "precision": 0.90625,
+                "recall": 0.725,
+                "f1": 0.8055555555555556
+              }
+            },
+            "invalid_outputs": 6,
+            "invalid_rate": 0.015,
+            "confusion": {
+              "activate_my_card": {
+                "activate_my_card": 36,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 1,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 2
+              },
+              "card_arrival": {
+                "activate_my_card": 0,
+                "card_arrival": 34,
+                "card_delivery_estimate": 6,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_delivery_estimate": {
+                "activate_my_card": 0,
+                "card_arrival": 5,
+                "card_delivery_estimate": 35,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_not_working": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 37,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 1,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 1,
+                "invalid": 0
+              },
+              "card_payment_not_recognised": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 32,
+                "lost_or_stolen_card": 4,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 2,
+                "invalid": 2
+              },
+              "lost_or_stolen_card": {
+                "activate_my_card": 0,
+                "card_arrival": 2,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 37,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 1
+              },
+              "pin_blocked": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 33,
+                "change_pin": 5,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 1
+              },
+              "change_pin": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 40,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "pending_card_payment": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 1,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 1,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 38,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "declined_card_payment": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 1,
+                "card_payment_not_recognised": 8,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 2,
+                "declined_card_payment": 29,
+                "invalid": 0
+              }
+            },
+            "top_confusions": [
+              {
+                "reference": "declined_card_payment",
+                "predicted": "card_payment_not_recognised",
+                "count": 8
+              },
+              {
+                "reference": "card_arrival",
+                "predicted": "card_delivery_estimate",
+                "count": 6
+              },
+              {
+                "reference": "card_delivery_estimate",
+                "predicted": "card_arrival",
+                "count": 5
+              },
+              {
+                "reference": "pin_blocked",
+                "predicted": "change_pin",
+                "count": 5
+              },
+              {
+                "reference": "card_payment_not_recognised",
+                "predicted": "lost_or_stolen_card",
+                "count": 4
+              },
+              {
+                "reference": "card_payment_not_recognised",
+                "predicted": "declined_card_payment",
+                "count": 2
+              },
+              {
+                "reference": "declined_card_payment",
+                "predicted": "pending_card_payment",
+                "count": 2
+              },
+              {
+                "reference": "lost_or_stolen_card",
+                "predicted": "card_arrival",
+                "count": 2
+              },
+              {
+                "reference": "activate_my_card",
+                "predicted": "card_not_working",
+                "count": 1
+              },
+              {
+                "reference": "activate_my_card",
+                "predicted": "lost_or_stolen_card",
+                "count": 1
+              }
+            ],
+            "minimum_class_recall": 0.725,
+            "scope": "Closed-set ten-intent card-service subset; not full BANKING77, out-of-scope detection or personal writing style"
+          }
+        ]
+      },
+      {
+        "model": "phi4mini",
+        "fewshot_sets_quality": [
+          {
+            "samples": 400,
+            "labels": [
+              "activate_my_card",
+              "card_arrival",
+              "card_delivery_estimate",
+              "card_not_working",
+              "card_payment_not_recognised",
+              "lost_or_stolen_card",
+              "pin_blocked",
+              "change_pin",
+              "pending_card_payment",
+              "declined_card_payment"
+            ],
+            "accuracy": 0.8875,
+            "macro_f1": 0.8899764299411936,
+            "per_class": {
+              "activate_my_card": {
+                "support": 40,
+                "precision": 1.0,
+                "recall": 0.875,
+                "f1": 0.9333333333333333
+              },
+              "card_arrival": {
+                "support": 40,
+                "precision": 0.7555555555555555,
+                "recall": 0.85,
+                "f1": 0.8
+              },
+              "card_delivery_estimate": {
+                "support": 40,
+                "precision": 0.8648648648648649,
+                "recall": 0.8,
+                "f1": 0.8311688311688312
+              },
+              "card_not_working": {
+                "support": 40,
+                "precision": 0.8837209302325582,
+                "recall": 0.95,
+                "f1": 0.9156626506024096
+              },
+              "card_payment_not_recognised": {
+                "support": 40,
+                "precision": 0.75,
+                "recall": 0.825,
+                "f1": 0.7857142857142857
+              },
+              "lost_or_stolen_card": {
+                "support": 40,
+                "precision": 0.8888888888888888,
+                "recall": 1.0,
+                "f1": 0.9411764705882353
+              },
+              "pin_blocked": {
+                "support": 40,
+                "precision": 0.972972972972973,
+                "recall": 0.9,
+                "f1": 0.935064935064935
+              },
+              "change_pin": {
+                "support": 40,
+                "precision": 0.9302325581395349,
+                "recall": 1.0,
+                "f1": 0.963855421686747
+              },
+              "pending_card_payment": {
+                "support": 40,
+                "precision": 0.9736842105263158,
+                "recall": 0.925,
+                "f1": 0.9487179487179487
+              },
+              "declined_card_payment": {
+                "support": 40,
+                "precision": 0.967741935483871,
+                "recall": 0.75,
+                "f1": 0.8450704225352113
+              }
+            },
+            "invalid_outputs": 2,
+            "invalid_rate": 0.005,
+            "confusion": {
+              "activate_my_card": {
+                "activate_my_card": 35,
+                "card_arrival": 3,
+                "card_delivery_estimate": 0,
+                "card_not_working": 2,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_arrival": {
+                "activate_my_card": 0,
+                "card_arrival": 34,
+                "card_delivery_estimate": 5,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_delivery_estimate": {
+                "activate_my_card": 0,
+                "card_arrival": 8,
+                "card_delivery_estimate": 32,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_not_working": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 38,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 1,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 1,
+                "invalid": 0
+              },
+              "card_payment_not_recognised": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 1,
+                "card_payment_not_recognised": 33,
+                "lost_or_stolen_card": 4,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 2
+              },
+              "lost_or_stolen_card": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 40,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "pin_blocked": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 1,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 36,
+                "change_pin": 3,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "change_pin": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 40,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "pending_card_payment": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 3,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 37,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "declined_card_payment": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 1,
+                "card_payment_not_recognised": 8,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 1,
+                "declined_card_payment": 30,
+                "invalid": 0
+              }
+            },
+            "top_confusions": [
+              {
+                "reference": "card_delivery_estimate",
+                "predicted": "card_arrival",
+                "count": 8
+              },
+              {
+                "reference": "declined_card_payment",
+                "predicted": "card_payment_not_recognised",
+                "count": 8
+              },
+              {
+                "reference": "card_arrival",
+                "predicted": "card_delivery_estimate",
+                "count": 5
+              },
+              {
+                "reference": "card_payment_not_recognised",
+                "predicted": "lost_or_stolen_card",
+                "count": 4
+              },
+              {
+                "reference": "activate_my_card",
+                "predicted": "card_arrival",
+                "count": 3
+              },
+              {
+                "reference": "pending_card_payment",
+                "predicted": "card_payment_not_recognised",
+                "count": 3
+              },
+              {
+                "reference": "pin_blocked",
+                "predicted": "change_pin",
+                "count": 3
+              },
+              {
+                "reference": "activate_my_card",
+                "predicted": "card_not_working",
+                "count": 2
+              },
+              {
+                "reference": "card_arrival",
+                "predicted": "lost_or_stolen_card",
+                "count": 1
+              },
+              {
+                "reference": "card_not_working",
+                "predicted": "declined_card_payment",
+                "count": 1
+              }
+            ],
+            "minimum_class_recall": 0.75,
+            "scope": "Closed-set ten-intent card-service subset; not full BANKING77, out-of-scope detection or personal writing style"
+          },
+          {
+            "samples": 400,
+            "labels": [
+              "activate_my_card",
+              "card_arrival",
+              "card_delivery_estimate",
+              "card_not_working",
+              "card_payment_not_recognised",
+              "lost_or_stolen_card",
+              "pin_blocked",
+              "change_pin",
+              "pending_card_payment",
+              "declined_card_payment"
+            ],
+            "accuracy": 0.8825,
+            "macro_f1": 0.8818059888773673,
+            "per_class": {
+              "activate_my_card": {
+                "support": 40,
+                "precision": 1.0,
+                "recall": 0.875,
+                "f1": 0.9333333333333333
+              },
+              "card_arrival": {
+                "support": 40,
+                "precision": 0.7777777777777778,
+                "recall": 0.875,
+                "f1": 0.8235294117647058
+              },
+              "card_delivery_estimate": {
+                "support": 40,
+                "precision": 0.9117647058823529,
+                "recall": 0.775,
+                "f1": 0.8378378378378378
+              },
+              "card_not_working": {
+                "support": 40,
+                "precision": 0.8043478260869565,
+                "recall": 0.925,
+                "f1": 0.8604651162790697
+              },
+              "card_payment_not_recognised": {
+                "support": 40,
+                "precision": 0.813953488372093,
+                "recall": 0.875,
+                "f1": 0.8433734939759037
+              },
+              "lost_or_stolen_card": {
+                "support": 40,
+                "precision": 0.851063829787234,
+                "recall": 1.0,
+                "f1": 0.9195402298850575
+              },
+              "pin_blocked": {
+                "support": 40,
+                "precision": 0.925,
+                "recall": 0.925,
+                "f1": 0.925
+              },
+              "change_pin": {
+                "support": 40,
+                "precision": 0.926829268292683,
+                "recall": 0.95,
+                "f1": 0.9382716049382716
+              },
+              "pending_card_payment": {
+                "support": 40,
+                "precision": 0.9487179487179487,
+                "recall": 0.925,
+                "f1": 0.9367088607594937
+              },
+              "declined_card_payment": {
+                "support": 40,
+                "precision": 0.9333333333333333,
+                "recall": 0.7,
+                "f1": 0.8
+              }
+            },
+            "invalid_outputs": 0,
+            "invalid_rate": 0.0,
+            "confusion": {
+              "activate_my_card": {
+                "activate_my_card": 35,
+                "card_arrival": 1,
+                "card_delivery_estimate": 0,
+                "card_not_working": 2,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 1,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_arrival": {
+                "activate_my_card": 0,
+                "card_arrival": 35,
+                "card_delivery_estimate": 3,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 2,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_delivery_estimate": {
+                "activate_my_card": 0,
+                "card_arrival": 9,
+                "card_delivery_estimate": 31,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_not_working": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 37,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 1,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 1,
+                "invalid": 0
+              },
+              "card_payment_not_recognised": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 1,
+                "card_payment_not_recognised": 35,
+                "lost_or_stolen_card": 3,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 1,
+                "invalid": 0
+              },
+              "lost_or_stolen_card": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 40,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "pin_blocked": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 37,
+                "change_pin": 3,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "change_pin": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 2,
+                "change_pin": 38,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "pending_card_payment": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 3,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 37,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "declined_card_payment": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 6,
+                "card_payment_not_recognised": 5,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 1,
+                "declined_card_payment": 28,
+                "invalid": 0
+              }
+            },
+            "top_confusions": [
+              {
+                "reference": "card_delivery_estimate",
+                "predicted": "card_arrival",
+                "count": 9
+              },
+              {
+                "reference": "declined_card_payment",
+                "predicted": "card_not_working",
+                "count": 6
+              },
+              {
+                "reference": "declined_card_payment",
+                "predicted": "card_payment_not_recognised",
+                "count": 5
+              },
+              {
+                "reference": "card_arrival",
+                "predicted": "card_delivery_estimate",
+                "count": 3
+              },
+              {
+                "reference": "card_payment_not_recognised",
+                "predicted": "lost_or_stolen_card",
+                "count": 3
+              },
+              {
+                "reference": "pending_card_payment",
+                "predicted": "card_payment_not_recognised",
+                "count": 3
+              },
+              {
+                "reference": "pin_blocked",
+                "predicted": "change_pin",
+                "count": 3
+              },
+              {
+                "reference": "activate_my_card",
+                "predicted": "card_not_working",
+                "count": 2
+              },
+              {
+                "reference": "card_arrival",
+                "predicted": "lost_or_stolen_card",
+                "count": 2
+              },
+              {
+                "reference": "change_pin",
+                "predicted": "pin_blocked",
+                "count": 2
+              }
+            ],
+            "minimum_class_recall": 0.7,
+            "scope": "Closed-set ten-intent card-service subset; not full BANKING77, out-of-scope detection or personal writing style"
+          },
+          {
+            "samples": 400,
+            "labels": [
+              "activate_my_card",
+              "card_arrival",
+              "card_delivery_estimate",
+              "card_not_working",
+              "card_payment_not_recognised",
+              "lost_or_stolen_card",
+              "pin_blocked",
+              "change_pin",
+              "pending_card_payment",
+              "declined_card_payment"
+            ],
+            "accuracy": 0.8625,
+            "macro_f1": 0.8654377810653304,
+            "per_class": {
+              "activate_my_card": {
+                "support": 40,
+                "precision": 1.0,
+                "recall": 0.85,
+                "f1": 0.918918918918919
+              },
+              "card_arrival": {
+                "support": 40,
+                "precision": 0.7804878048780488,
+                "recall": 0.8,
+                "f1": 0.7901234567901234
+              },
+              "card_delivery_estimate": {
+                "support": 40,
+                "precision": 0.8333333333333334,
+                "recall": 0.75,
+                "f1": 0.7894736842105263
+              },
+              "card_not_working": {
+                "support": 40,
+                "precision": 0.7708333333333334,
+                "recall": 0.925,
+                "f1": 0.8409090909090909
+              },
+              "card_payment_not_recognised": {
+                "support": 40,
+                "precision": 0.7619047619047619,
+                "recall": 0.8,
+                "f1": 0.7804878048780488
+              },
+              "lost_or_stolen_card": {
+                "support": 40,
+                "precision": 0.8297872340425532,
+                "recall": 0.975,
+                "f1": 0.896551724137931
+              },
+              "pin_blocked": {
+                "support": 40,
+                "precision": 0.8695652173913043,
+                "recall": 1.0,
+                "f1": 0.9302325581395349
+              },
+              "change_pin": {
+                "support": 40,
+                "precision": 1.0,
+                "recall": 0.9,
+                "f1": 0.9473684210526315
+              },
+              "pending_card_payment": {
+                "support": 40,
+                "precision": 0.9736842105263158,
+                "recall": 0.925,
+                "f1": 0.9487179487179487
+              },
+              "declined_card_payment": {
+                "support": 40,
+                "precision": 0.9655172413793104,
+                "recall": 0.7,
+                "f1": 0.8115942028985508
+              }
+            },
+            "invalid_outputs": 3,
+            "invalid_rate": 0.0075,
+            "confusion": {
+              "activate_my_card": {
+                "activate_my_card": 34,
+                "card_arrival": 2,
+                "card_delivery_estimate": 0,
+                "card_not_working": 3,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_arrival": {
+                "activate_my_card": 0,
+                "card_arrival": 32,
+                "card_delivery_estimate": 6,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 2,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_delivery_estimate": {
+                "activate_my_card": 0,
+                "card_arrival": 7,
+                "card_delivery_estimate": 30,
+                "card_not_working": 2,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "card_not_working": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 37,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 1,
+                "pin_blocked": 1,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 1,
+                "invalid": 0
+              },
+              "card_payment_not_recognised": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 1,
+                "card_payment_not_recognised": 32,
+                "lost_or_stolen_card": 3,
+                "pin_blocked": 1,
+                "change_pin": 0,
+                "pending_card_payment": 1,
+                "declined_card_payment": 0,
+                "invalid": 2
+              },
+              "lost_or_stolen_card": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 39,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 1
+              },
+              "pin_blocked": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 40,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "change_pin": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 0,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 4,
+                "change_pin": 36,
+                "pending_card_payment": 0,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "pending_card_payment": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 0,
+                "card_payment_not_recognised": 3,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 37,
+                "declined_card_payment": 0,
+                "invalid": 0
+              },
+              "declined_card_payment": {
+                "activate_my_card": 0,
+                "card_arrival": 0,
+                "card_delivery_estimate": 0,
+                "card_not_working": 5,
+                "card_payment_not_recognised": 7,
+                "lost_or_stolen_card": 0,
+                "pin_blocked": 0,
+                "change_pin": 0,
+                "pending_card_payment": 0,
+                "declined_card_payment": 28,
+                "invalid": 0
+              }
+            },
+            "top_confusions": [
+              {
+                "reference": "card_delivery_estimate",
+                "predicted": "card_arrival",
+                "count": 7
+              },
+              {
+                "reference": "declined_card_payment",
+                "predicted": "card_payment_not_recognised",
+                "count": 7
+              },
+              {
+                "reference": "card_arrival",
+                "predicted": "card_delivery_estimate",
+                "count": 6
+              },
+              {
+                "reference": "declined_card_payment",
+                "predicted": "card_not_working",
+                "count": 5
+              },
+              {
+                "reference": "change_pin",
+                "predicted": "pin_blocked",
+                "count": 4
+              },
+              {
+                "reference": "activate_my_card",
+                "predicted": "card_not_working",
+                "count": 3
+              },
+              {
+                "reference": "card_payment_not_recognised",
+                "predicted": "lost_or_stolen_card",
+                "count": 3
+              },
+              {
+                "reference": "pending_card_payment",
+                "predicted": "card_payment_not_recognised",
+                "count": 3
+              },
+              {
+                "reference": "activate_my_card",
+                "predicted": "card_arrival",
+                "count": 2
+              },
+              {
+                "reference": "card_arrival",
+                "predicted": "lost_or_stolen_card",
+                "count": 2
+              }
+            ],
+            "minimum_class_recall": 0.7,
+            "scope": "Closed-set ten-intent card-service subset; not full BANKING77, out-of-scope detection or personal writing style"
+          }
+        ]
+      }
+    ],
+    "limits": "Test set already observed. Not confirmatory, no adjusted p-values; CI conditional on fixed trained models, not data-subset or optimization-seed population uncertainty. Original LaMP corpus_score code/results untouched."
+  },
+  "lamp": {
+    "aggregate_path": "results/lamp8b_campaign_results.json",
+    "aggregate_sha256": "7cd037666f0c196ebf9b42b65807b80ea9ce6664e93fbbe45d8b84eff44749ee",
+    "new_trainings": 12,
+    "old4b_results_preserved": true
+  },
+  "total_new_cloud_trainings_in_current_mainline": 514,
+  "limits": [
+    "Fixed LaMP500 training,1500 dev,1496 test; three optimization seeds, no resampling of users/training data.",
+    "Nominal per-comparison intervals, no multiplicity correction; zero-crossing is not equivalence.",
+    "Original corpus_score bootstrap retained; no seed pooling and no new statistics computed by this exporter.",
+    "BERTScore, surface style and copying do not prove factual correctness, deep personal style or no forgetting.",
+    "Imported metadata and predictions audited; full checkpoint/optimizer binaries not downloaded or independently replayed locally.",
+    "4B versus8B differs in protocol/context/platform; not a causal parameter-scale or GPU comparison.",
+    "Qwen375 full grid, Mistral35 and Phi35 anchors: unequal hyperparameter search, not architecture-only causality.",
+    "BANKING500 fixed sample study plus independent draw study; fixed128 updates are unequal epochs/tokens.",
+    "BANKING cloud original-file audit plus local export cross-check, not all raw originals imported.",
+    "No new human/paid-judge/large general-ability matrix; code license remains unassigned."
+  ],
+  "source_sha256": {
+    "experiments/lamp8b_local_evaluation_v1/final_results.json": "eb458ead7a0b3612b5d73d9c5ce7b7396465382f01076c182731e7b07f705b98",
+    "experiments/private_transfer/cloud_analysis_review_20261201/main_cells.csv": "8b4c7d6b727898d29a77b4f4abb3f007d3c8a6b07c9ec147cf6e68cbcca4002e",
+    "experiments/private_transfer/cloud_analysis_review_20261201/sample_size_cells.csv": "04aec64da6d62e47eba563b94ae34e0c26c63e8cab3389713c5ed8e8fe5cd805",
+    "experiments/private_transfer/resampling_review_20261201/analysis.json": "bd6cefb6e1b7b2247b0f41d50b719d774c71c8c4b2c0a747cdcb2bd36b2d6313",
+    "experiments/private_transfer/followup_statistics_review_20261201/results.json": "f18f55cb7421296cf65248901e9651bffe911c74ec929583bafcb06514494dbf",
+    "experiments/private_transfer/cloud_analysis_review_20261201/centroid_baselines.json": "a0b87a23ccade855ad2a11d5e6de93ae097be216f8543550ca727d68f0db4a20"
+  }
+}

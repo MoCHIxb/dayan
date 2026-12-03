@@ -45,3 +45,6 @@ private_transfer_manifest.json
 !examples/text_safety_v1/joint/train.jsonl
 !examples/text_safety_v1/joint/dev.jsonl
 !examples/text_safety_v1/joint/test.jsonl
+
+# Owner-supplied document template archives are local drafting inputs.
+/docs/template/*.zip

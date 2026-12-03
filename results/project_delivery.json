@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-03",
+  "stage": "analysis_and_report_delivered_owner_review_pending",
+  "experiments": {
+    "current_cloud_unique_trainings": 514,
+    "banking_main": 445,
+    "new_sample_size": 45,
+    "new_data_resampling": 12,
+    "new_lamp": 12,
+    "reused500_not_double_counted": 15,
+    "lamp_complete_test_generations": 32,
+    "lamp_cpu_jobs": 54,
+    "original2000_corpus_bootstraps": 18
+  },
+  "validation": {
+    "lamp54_receipts_and_outputs_checked": true,
+    "source_final_sha256": "eb458ead7a0b3612b5d73d9c5ce7b7396465382f01076c182731e7b07f705b98",
+    "cpu_tests": 270,
+    "passed": 270,
+    "pdf_pages": 27,
+    "tables": 12,
+    "vector_figures": 6,
+    "references": 12,
+    "all_pages_rendered_and_visually_checked": true,
+    "independent_source_zip_compile_passed": true,
+    "template_class_bytes_preserved": true
+  },
+  "files_sha256": {
+    "docs/70_project_report_draft.md": "e78925016d0253daa296fb5982443f25cd664827cc6907b45c29893ba0faa4c4",
+    "docs/78_completed_experiment_analysis.md": "e4ec9fd06852e40ab11dd62bb2a9169fbe2b82fd0d6004337a840d878c410dd5",
+    "docs/79_low_resource_adaptation_guide.md": "4f6a52e5ec3cd7f965e7e34a611c23b908e20b5322d4d5379fae086731b75acd",
+    "docs/80_project_delivery.md": "52d11876b77e415aa4185106ff83a05b87ec0001ccaa06800f8aa599e010cf05",
+    "results/lamp8b_campaign_results.json": "7cd037666f0c196ebf9b42b65807b80ea9ce6664e93fbbe45d8b84eff44749ee",
+    "results/completed_research_summary.json": "e5813529020daf295ae94ae0714b83e0449c4ae0bd60cce950ffc449e6f6d000",
+    "outputs/project_report_v2/report.pdf": "d4827e7c1e3322277a49365d1c551d0c6f6cd7a63233e252694aefbfeee9287c",
+    "outputs/project_report_v2/project_report_source_v2.zip": "f46f1dbdd85c5c4811fcf5ce4c5dc4fbeedf89c2e6ba0b25753609b526f0af23",
+    "outputs/project_report_v2/delivery_manifest.json": "b7e1de1f73dea3319e102e43e51898d77be8acbbde0e54089d99b2b958ff8bd6",
+    "outputs/project_report_v2/qa_validation.json": "13e3288de4f624a2ae3ab60b18655ca918ffb602f96bcebdd273addddf767a93"
+  },
+  "not_public": [
+    "outputs PDF/source zip delivered locally",
+    "raw LaMP/SMS/BANKING text",
+    "per-example predictions and labels",
+    "models,adapters,checkpoints and private transfers"
+  ],
+  "remaining": [
+    "owner cover identity and final wording review",
+    "code license if a formal release is wanted",
+    "subjective/paid judge/general capability validation deferred, no invented results",
+    "cloud backup or deletion requires separate explicit scope, no deletion performed"
+  ],
+  "publication": "source/protocol/aggregate/report Markdown on GitHub; standalone report artifacts local; no code license assigned",
+  "whole_project_all_proposal_goals_claimed": false
+}

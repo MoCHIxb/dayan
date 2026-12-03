@@ -1,3 +1,13 @@
+## 2026-12-03 当前状态：实验分析与报告交付收尾完成
+
+所有者要求继续分析和交付。当前主线514次唯一云端训练（445 BANKING主体、45新增规模、12真实数据抽样、12新LaMP），不重复计算500条复用15次，不计旧4B/范围外8次/探针。LaMP final_results SHA eb458ead7a0b3612b5d73d9c5ce7b7396465382f01076c182731e7b07f705b98；12训练/32完整1496生成/12完整1500 dev/68GPU收据与54CPU收据已核查。18项原2000次corpus_score bootstrap和12 BERTScore均完成，零原算法变更，原20/24等协议保持。当前无模型或统计任务运行，不需要新训练/监控。
+
+新增78完整解释、79方法/复现指南、80交付索引；results/lamp8b_campaign_results.json及completed_research_summary.json只含聚合，不发布错误案例原文/测试ID/预测。summarize_completed_research.py可对54真实收据重查后导出，不重新运行统计。12逐种子有画像微调BLEU和BERTScore增益名义区间均正，但不作多重校正/用户总体保证。Qwen量化直接BLEU三CI跨0；Mistral一正一负一跨0，不能称等效。LaMP NF4分别约省34.9/59.9% allocated，但多42.7/34.8% worker时间。复制增加、Qwen长度误差变差、每种子109–455条ROUGE-L退步、19–71条达到输出上限均保留，不证明深层风格、事实正确或无遗忘。
+
+70号报告已按实际完成结果更新，outputs/project_report_v2/report.pdf为27页/12表/6矢量图/12参考文献，独立project_report_source_v2.zip可编译。原模板class/LICENSE与封面素材保留，v1与修改前快照不覆盖；没有声明/致谢/在读成果。逐页图像及文本/缺字/溢出检查通过；独立解压源码目录编译通过。270 CPU回归通过。封面真实身份字段仍空，需所有者填写与审阅；源码包与PDF本地交付，不推送outputs。
+
+README/索引/AGENTS最新范围及local_progress已更新，旧准备JSON仍为其日期的历史快照，不修改冻结记录。BANKING原件云端审计＋本地导出复核的边界、已精简二进制不可重放和LaMP未下载大二进制边界均保留。云端原件不删除，历史local_pause_status不改。主观/付费judge/大通用矩阵继续暂缓；许可证未指定，GitHub维护不等于正式开源发行。后续先审阅80号和报告，不自动恢复1125未选680或任何旧队列。
+
 # 当前交接：IntentTune客服意图识别与RTX3090
 
 2026-11-14更新。项目D:\dayan；[GitHub](https://github.com/MoCHIxb/dayan)。开题计划和所有者最新指示优先。完整MVP/商业软件不是必做项；交付可运行仓库、启动命令、配置、接口与方法指南。
@@ -323,6 +333,13 @@ cloud/run_research_banking.sh check核验已有CPUv3、九项GPU诊断原收据�
 500条复用同时对原6套BF16零样本/10示例基线重新核查阶段收据和全400预测/参考，不复用未经此次核验的其他量化基线。全部210项CPU测试通过（5项环境跳过），无本地GPU执行；云端prepare/run待所有者操作。
 
 
+## 2026-11-29 项目结题报告初稿v1
+
+所有者要求按docs/template内USTC LaTeX模板撰写大学生研究项目结题报告，明确不是学位论文；后续补充要求保留封面、调整标题副标题。新docs/70_project_report_draft.md为约9500中文字符的完整主体，6章、9表、3图、12条一手文献；不替换历史42号初稿。outputs/project_report_v1/report.pdf为23页排版稿，project_report_source_v1.zip为独立可编译源码包（含原class/LICENSE和两项封面素材）；cover_info.tex身份字段留空。未加入声明、致谢、在读成果或示例附录；PDF中无学位/本科毕业论文标签。原class字节不变，自定义封面/页眉/目录，模板封面校名标志保留。全文采用LaMP小样本及PEFT→三基座445组→质量/资源与配置指南主线，不以软件框架或新算法为主要贡献。
+
+稿中明确云端仅聚合复算、原始证据包仍待本地审计，Phi int8零样本异常待诊断；新增45次BF16样本量实验只写固定方案，不填成绩或虚构曲线。原始corpus_score统计不重算。PDF逐页渲染并检查，无空白页/overfull/缺字；qa_final/validation.json及delivery_manifest.json保留来源和交付SHA。此轮只撰写文档与排版，没有运行模型、改变冻结脚本或发起新GPU工作。
+
+
 ## 2026-11-30 样本量prepare的intent元数据修复
 
 所有者粘贴f490cd4云端prepare报KeyError:intent，位置为source_rows，早于新数据目录创建/配置物化和任何GPU训练。原因：verify_prepared返回模型用标准字段，丢弃intent/provenance；构建器误用其返回值做元数据统计。只改独立research_sample_size.py：先原校验，再读原JSONL保留元数据；verify_data同样处理。旧验证器、冻结445源码、69科学协议和数据/标签/预算不变。新增真实验证器回归，并在临时目录使用现有真实BANKING77原500记录完成50/100/200构建/审核，100dev/400test原字节不变。211项CPU测试通过（5跳过），云端修复后结果仍待回报。无需删除目录或run --resume，pull后重新prepare，核验通过才首次run。失败粘贴和哈希私有保存experiments/maintenance_20261130；操作说明docs/71_sample_size_prepare_recovery.md。
@@ -361,7 +378,6 @@ LaMP两模型完整6992次原生编码无issues；最大完整序列均801。Qwe
 新增76号、configs/lamp8b_followup_v1/protocol.json、gpu_probe_lamp8b.py/cloud入口：四组Qwen/Mistral×BF16/NF4，r16/a32。各自重新编码全部500训练并选最长两条真实记录，独立step1保存adapter/optimizer/scheduler/Torch CPU-CUDA/Python-NumPy RNG及trainer状态，新进程恢复step2、有限loss/梯度并生成128，生成cache开启。默认plan或缺--execute不执行，run --execute才串行GPU；共享旧pipeline/GPU锁，失败留现场，不重试旧目录。verify核验七类必需状态、适配器r16/a32/目标模块、两条长度、两次有限loss/资源、生成哈希/来源/长度及模型资产原文件关联。诊断只用train，不合成padding或训练test，不冒充正式12训练/全1496测试/无中断数值等价。training_ready仍false。需要所有者云端run/verify回报后继续正式12训练及完整评价协议/runner，不自动启动后续长队列。
 
 新增8项CPU测试含原生完整覆盖/超长拒绝、默认不执行、最长真实记录选择、原诊断科学体AST一致、状态篡改/缺失拒绝等；完整254项CPU回归通过。旧gpu_probe_research/grid及20/24/65/66/69/74、新已完成科学实现均未修改。结果和CPU检查不证明云端GPU已通过，本地未运行模型。旧项目未提交论文草稿和其他工作区改动继续保留。
-
 ## 2026-12-01 LaMP四组GPU诊断通过回报，正式12训练与完整CPU评价已备好
 
 所有者终端474f845的run/verify已回报all_conditions=true及four_lamp_diagnostic_receipts_verified_not_formal_training；Qwen BF16/NF4峰值17.0529/9.9266 GiB，Mistral14.5677/6.6252 GiB。只是终端回报，原四份诊断文件未导入本地；新prepare必须真实云端重核验四组全状态、来源和生成。training_ready=false表示正式训练未执行，不是诊断失败。旧76/探针/预算文件不修改。

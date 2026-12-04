@@ -4890,7 +4890,7 @@
   },
   "lamp": {
     "aggregate_path": "results/lamp8b_campaign_results.json",
-    "aggregate_sha256": "7cd037666f0c196ebf9b42b65807b80ea9ce6664e93fbbe45d8b84eff44749ee",
+    "aggregate_sha256": "9e95a837747cc60cab0eeae9e16ff83f4ac870afdf823642a7d68add7750ec25",
     "new_trainings": 12,
     "old4b_results_preserved": true
   },

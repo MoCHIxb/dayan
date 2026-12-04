@@ -3367,6 +3367,8 @@
   "nf4_minus_bf16": [
     {
       "model": "qwen3_8b",
+      "training_seed": 20261113,
+      "bootstrap_seed": 20251206,
       "samples": 1496,
       "bootstrap_resamples": 2000,
       "seed": 20251206,
@@ -3406,6 +3408,8 @@
     },
     {
       "model": "qwen3_8b",
+      "training_seed": 20261117,
+      "bootstrap_seed": 20251206,
       "samples": 1496,
       "bootstrap_resamples": 2000,
       "seed": 20251206,
@@ -3445,6 +3449,8 @@
     },
     {
       "model": "qwen3_8b",
+      "training_seed": 20261123,
+      "bootstrap_seed": 20251206,
       "samples": 1496,
       "bootstrap_resamples": 2000,
       "seed": 20251206,
@@ -3484,6 +3490,8 @@
     },
     {
       "model": "mistral7b",
+      "training_seed": 20261113,
+      "bootstrap_seed": 20251206,
       "samples": 1496,
       "bootstrap_resamples": 2000,
       "seed": 20251206,
@@ -3523,6 +3531,8 @@
     },
     {
       "model": "mistral7b",
+      "training_seed": 20261117,
+      "bootstrap_seed": 20251206,
       "samples": 1496,
       "bootstrap_resamples": 2000,
       "seed": 20251206,
@@ -3562,6 +3572,8 @@
     },
     {
       "model": "mistral7b",
+      "training_seed": 20261123,
+      "bootstrap_seed": 20251206,
       "samples": 1496,
       "bootstrap_resamples": 2000,
       "seed": 20251206,

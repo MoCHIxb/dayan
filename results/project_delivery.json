@@ -25,15 +25,16 @@
     "independent_source_zip_compile_passed": true,
     "template_class_bytes_preserved": true,
     "cpu_tests_run_date": "2026-12-03",
-    "report_reorganization_checks": "24pages/12tables/6figures/independent_source_compile; no model/statistical rerun"
+    "report_reorganization_checks": "24pages/12tables/6figures/independent_source_compile; no model/statistical rerun",
+    "direct_contrast_training_seed_labels_checked": true
   },
   "files_sha256": {
     "docs/70_project_report_draft.md": "1083befe7ec4b62eff209f25620e9de99ff0c45d6406416b3405d9bed7f97832",
-    "docs/78_completed_experiment_analysis.md": "e4ec9fd06852e40ab11dd62bb2a9169fbe2b82fd0d6004337a840d878c410dd5",
+    "docs/78_completed_experiment_analysis.md": "ab69c6f5c88e673e1657a23bb419e1b63c044c823c647c40ce73189ffb19037d",
     "docs/79_low_resource_adaptation_guide.md": "4f6a52e5ec3cd7f965e7e34a611c23b908e20b5322d4d5379fae086731b75acd",
     "docs/80_project_delivery.md": "1f7b887894db04b796968ae29306d2ab73d933b09cd164839d321869068d247a",
-    "results/lamp8b_campaign_results.json": "7cd037666f0c196ebf9b42b65807b80ea9ce6664e93fbbe45d8b84eff44749ee",
-    "results/completed_research_summary.json": "e5813529020daf295ae94ae0714b83e0449c4ae0bd60cce950ffc449e6f6d000",
+    "results/lamp8b_campaign_results.json": "9e95a837747cc60cab0eeae9e16ff83f4ac870afdf823642a7d68add7750ec25",
+    "results/completed_research_summary.json": "faf1a117d4ffaaec1303a0708b0b1a6c95106ab55305e2df5fceee99f27ac634",
     "outputs/project_report_v3/report.pdf": "d5f459e9f0d20d709f1404249f9489145fab02af747c5296f81eb70371530ea7",
     "outputs/project_report_v3/project_report_source_v3.zip": "3b0e8ba13a63c61c1ca20bc552e8cfa09a288a6b8c2114f895a0296dad4ca95b",
     "outputs/project_report_v3/delivery_manifest.json": "29b354dc761188b33be61bc234c953602c1f427cf067f46e2a023fe36cc0d977",

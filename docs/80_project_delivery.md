@@ -1,21 +1,21 @@
 # 项目交付状态与证据索引
 
-日期：2026-12-03。当前状态：已完成既定实验、完整评价、综合分析和结题报告结果整合稿，等待所有者审阅身份信息与最终文字。不等同于已完成所有开题展望、主观评价或正式开源发行。
+日期：2026-12-04。当前状态：已完成既定实验、完整评价、综合分析和结题报告研究报告修订稿，等待所有者审阅身份信息与最终文字。不等同于已完成所有开题展望、主观评价或正式开源发行。
 
 ## 交付物
 
 |内容|位置|状态|
 |---|---|---|
 |结果综合解读|docs/78_completed_experiment_analysis.md|已完成，含负结果与边界|
-|研究报告主体|docs/70_project_report_draft.md|结果整合稿，6章/12表/6图|
-|本地报告PDF|outputs/project_report_v2/report.pdf|27页、逐页检查|
-|可独立编译源码|outputs/project_report_v2/project_report_source_v2.zip|原模板class/LICENSE保留，解压目录编译通过|
+|研究报告主体|docs/70_project_report_draft.md|研究报告修订稿，6章/12表/6图|
+|本地报告PDF|outputs/project_report_v3/report.pdf|24页、逐页检查|
+|可独立编译源码|outputs/project_report_v3/project_report_source_v3.zip|原模板class/LICENSE保留，解压目录编译通过|
 |低资源适配指南|docs/79_low_resource_adaptation_guide.md|查看结果与新复现分开；无自动新训练|
 |LaMP公开机器聚合|results/lamp8b_campaign_results.json|质量/资源/风格/复制/分层与逐种子区间，不含原文|
 |全项目机器聚合|results/completed_research_summary.json|BANKING网格、样本量、重抽样、提示统计与轻量参照|
 |交付机器清单|results/project_delivery.json|结果/报告/源码/QA的哈希和实际状态|
 
-GitHub维护报告Markdown、代码、协议、指南和聚合；PDF与源码zip在本地交付，不将outputs或原始模板zip推送到仓库。原v1报告和修改前快照留在本地，没有覆盖或删除。
+GitHub维护报告Markdown、代码、协议、指南和聚合；PDF与源码zip在本地交付，不将outputs或原始模板zip推送到仓库。原v1/v2报告和修改前快照留在本地，没有覆盖或删除。
 
 ## 核验摘要
 
@@ -24,7 +24,7 @@ GitHub维护报告Markdown、代码、协议、指南和聚合；PDF与源码zip
 - LaMP私有final_results.json SHA256：eb458ead7a0b3612b5d73d9c5ce7b7396465382f01076c182731e7b07f705b98；私有下载包SHA256：5c84c00b519c92f351f1b0126c54949c72a976e1b1651a3e2e43ece20af97633。
 - BANKING为云端原保留文件审计＋本地导出复核，490条主/规模曲线及含复用517套指标重算；数据抽样另12条。不是本地重读全部云端原件，也不能重放已精简权重。
 - 270项CPU回归通过。新增聚合导出器直接对54真实收据、各结果及原最终文件交叉检查；不执行模型或重新bootstrap。
-- PDF27页无空白/缺字/overfull；12表和6幅矢量图逐页检查，原class字节相同。存在少量underfull与系统字体提示，不是内容溢出；跨系统排版依赖中文字体。
+- PDF24页无空白/缺字/overfull；12表和6幅矢量图逐页检查，原class字节相同。存在少量underfull与系统字体提示，不是内容溢出；跨系统排版依赖中文字体。
 
 ## 私有证据保持位置
 

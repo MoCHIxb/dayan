@@ -1,11 +1,11 @@
 # 低资源大模型适配：多基座PEFT实验研究
 
-当前状态（2026-12-03）：实验、完整评价与结果整合已完成，进入结题报告审阅。研究依据开题书与所有者最新指示，重点为多个文本基座的LoRA/量化PEFT、Rank/Alpha、50–500条真实数据及质量—资源权衡；不以GUI、商业软件或新LoRA算法为贡献。
+当前状态（2026-12-04）：实验、完整评价与结果整合已完成，进入结题报告审阅。研究依据开题书与所有者最新指示，重点为多个文本基座的LoRA/量化PEFT、Rank/Alpha、50–500条真实数据及质量—资源权衡；不以GUI、商业软件或新LoRA算法为贡献。
 
 ## 先阅读
 
 - [完整结果分析](docs/78_completed_experiment_analysis.md)：LaMP两基座质量、语义、配对区间、复制与失败边界，以及BANKING综合解释。
-- [大学生研究项目结题报告：结果整合稿](docs/70_project_report_draft.md)：保留封面要求，6章、12表、6图，正文不含声明/致谢/在读成果。
+- [大学生研究项目结题报告：研究报告修订稿](docs/70_project_report_draft.md)：保留封面要求，6章、12表、6图，正文不含声明/致谢/在读成果。
 - [低资源适配实践与复现指南](docs/79_low_resource_adaptation_guide.md)：任务、数据、配方、执行、评价与采用决策。
 - [交付状态与证据路径](docs/80_project_delivery.md)、[最新交接](docs/17_new_chat_handoff.md)、[文档索引](docs/INDEX.md)。
 
@@ -48,4 +48,4 @@ $env:PYTHONPATH='src;scripts'
 
 BANKING使用云端原文件审计＋本地分析导出交叉复核；部分二进制按原规则精简，无法重放全部原权重。LaMP下载包不含checkpoint/optimizer二进制，不能称本地完整重放。所有云端原件与失败证据保留，本次没有删除。
 
-报告PDF及可独立编译源码在本地outputs/project_report_v2，GitHub维护Markdown主体、指南及聚合。封面个人身份留待本人填写；主观盲评、付费judge与大规模通用能力矩阵继续暂缓。无需为本轮结题自动增加训练。
+报告PDF及可独立编译源码在本地outputs/project_report_v3，GitHub维护Markdown主体、指南及聚合。封面个人身份留待本人填写；主观盲评、付费judge与大规模通用能力矩阵继续暂缓。无需为本轮结题自动增加训练。

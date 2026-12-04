@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "stage": "research_experiments_complete_report_delivery",
   "current_cloud_unique_trainings": 514,
   "lamp_cpu_jobs_complete": 54,
@@ -143,5 +143,7 @@
       "gpu_started": false,
       "cpu_tests": 125
     }
-  }
+  },
+  "report_version": "v3_research_organized",
+  "report_path": "outputs/project_report_v3/report.pdf"
 }
